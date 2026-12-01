@@ -687,7 +687,7 @@ tbody tr:nth-child(even){background:rgba(45,1,127,.025)}
 /* ══════════ إعدادات الكتيب القابلة للتعديل ══════════ */
 /* __USER_CONFIG_START__ */
 let CFG = {
-  "build": "2026-12-01",
+  "build": "2026-12-02",
   "theme": "aura",
   "gateEnabled": true,
   "syncUrl": "",
