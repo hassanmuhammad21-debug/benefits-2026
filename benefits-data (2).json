@@ -1,0 +1,3091 @@
+{
+  "cfg": {
+    "build": "2026-12-01",
+    "theme": "aura",
+    "gateEnabled": true,
+    "syncUrl": "",
+    "passwords": {
+      "A": "12345",
+      "B": "123456",
+      "C": "1234567"
+    },
+    "adminPass": "Admin&12345",
+    "title": {
+      "ar": "كتيب المزايا للعاملين 2026",
+      "en": "Employee Benefits Book 2026"
+    },
+    "sub": {
+      "ar": "دليلك التفاعلي الشامل لجميع مزايا وبرامج عائلة mylo & b_labs — كل ما تحتاجه من رعاية، وتطوير، وخصومات في مكان واحد.",
+      "en": "Your interactive guide to all mylo & b_labs employee benefits — healthcare, growth, rewards, and perks in one place."
+    }
+  },
+  "nodes": [
+    {
+      "id": "discounts",
+      "c": "#DE1682",
+      "c2": "#9D1476",
+      "cat": "lifestyle",
+      "feat": 1,
+      "ic": "tag",
+      "wide": 1,
+      "t": {
+        "ar": "التخفيضات",
+        "en": "Discounts"
+      },
+      "intro": {
+        "ar": "اتفاقيات بين بي تك وشركاء خارجيين بتديك أسعار أقل من المتاح للأفراد.",
+        "en": "Agreements between B.Tech and external partners that give you rates individuals don't get."
+      },
+      "foot": {
+        "ar": "التخفيضات بتتحدّث أول بأول حسب الاتفاقيات السارية. لو عندك اقتراح لشريك جديد، ارسلها إلى فريق الموارد البشرية.",
+        "en": "Offers are updated as agreements change. To suggest a new partner, send it to the HR team."
+      },
+      "children": [
+        {
+          "id": "food",
+          "c": "#DE1682",
+          "ic": "cup",
+          "t": {
+            "ar": "مطاعم وكافيهات",
+            "en": "Restaurants & cafés"
+          },
+          "d": {
+            "ar": "تخفيضات على الأكل والمشروبات من فرع المقر ومن فروع الشركاء.",
+            "en": "Food and drink offers at the HQ branch and partner outlets."
+          },
+          "n": {
+            "ar": "شريكان",
+            "en": "2 partners"
+          },
+          "offers": [
+            {
+              "n": "BreadFast",
+              "logo": "L.breadfast",
+              "img": "deal_breadfast",
+              "c": "#E8590C",
+              "pct": "10%",
+              "u": {
+                "ar": "على المأكولات",
+                "en": "on food"
+              },
+              "kind": {
+                "ar": "فرع داخل مقر تاج سيتي · الدور الأول",
+                "en": "Branch inside Taj City HQ · first floor"
+              },
+              "p": {
+                "ar": "فرع BreadFast جوه المقر بيقدّم تخفيض دائم لكل موظفي بي تك على الفطار والمشروبات طول اليوم.",
+                "en": "The BreadFast branch inside the office gives every B.Tech employee a standing discount on breakfast and drinks all day."
+              },
+              "r": [
+                [
+                  "10%",
+                  {
+                    "ar": "على أسعار المأكولات",
+                    "en": "off food prices"
+                  }
+                ],
+                [
+                  "12%",
+                  {
+                    "ar": "على أسعار المشروبات",
+                    "en": "off drink prices"
+                  }
+                ],
+                [
+                  "!",
+                  {
+                    "ar": "التخفيض داخل فرع المقر الرئيسي فقط",
+                    "en": "Valid at the head office branch only"
+                  }
+                ]
+              ],
+              "end": null
+            },
+            {
+              "n": "Despacito",
+              "logo": "L.despacito",
+              "img": "deal_despacito",
+              "c": "#D6336C",
+              "pct": "15%",
+              "u": {
+                "ar": "على الفاتورة",
+                "en": "off the bill"
+              },
+              "kind": {
+                "ar": "حلواني ومطاعم · فروع متعددة",
+                "en": "Patisserie & restaurants · multiple branches"
+              },
+              "p": {
+                "ar": "تخفيض واحد يشمل ثلاث علامات: حلواني ديسباسيتو، مطعم ديسباسيتو، ومطعم ورقة لحمة.",
+                "en": "One discount covering three brands: Despacito Patisserie, Despacito Restaurant and Waraet Lahma."
+              },
+              "r": [
+                [
+                  "✓",
+                  {
+                    "ar": "حلواني ديسباسيتو ومطعم ديسباسيتو",
+                    "en": "Despacito Patisserie & Restaurant"
+                  }
+                ],
+                [
+                  "✓",
+                  {
+                    "ar": "مطعم ورقة لحمة",
+                    "en": "Waraet Lahma restaurant"
+                  }
+                ],
+                [
+                  "✕",
+                  {
+                    "ar": "لا يشمل المكسرات والمنتجات المستوردة",
+                    "en": "Excludes nuts and imported products"
+                  }
+                ]
+              ],
+              "end": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "id": "travel",
+          "c": "#9E1478",
+          "ic": "palm",
+          "t": {
+            "ar": "سياحة وترفيه",
+            "en": "Travel & leisure"
+          },
+          "d": {
+            "ar": "عروض على الإقامة والرحلات وحجز الفنادق والطيران.",
+            "en": "Offers on stays, trips, hotels and flights."
+          },
+          "n": {
+            "ar": "شريكان",
+            "en": "2 partners"
+          },
+          "offers": [
+            {
+              "n": "Soul Hospitality",
+              "logo": "L.soul",
+              "img": "deal_soul",
+              "c": "#0E7FBF",
+              "pct": "10%",
+              "u": {
+                "ar": "على الحجز",
+                "en": "off booking"
+              },
+              "kind": {
+                "ar": "تأجير وحدات وشاليهات · الساحل الشمالي",
+                "en": "Units & chalets · North Coast"
+              },
+              "p": {
+                "ar": "سول بتقدّم خدمات تأجير شاليهات ووحدات في الساحل الشمالي بأسعار مخفضة لموظفي بي تك.",
+                "en": "Soul offers chalet and unit rentals on the North Coast at reduced rates for B.Tech employees."
+              },
+              "r": [
+                [
+                  "✓",
+                  {
+                    "ar": "أمواج",
+                    "en": "Amwaj"
+                  }
+                ],
+                [
+                  "✓",
+                  "GAIA"
+                ],
+                [
+                  "✓",
+                  "Mountain View"
+                ]
+              ],
+              "end": "2026-08-31"
+            },
+            {
+              "n": "Vantage Travel",
+              "logo": "L.vantage",
+              "img": "deal_vantage",
+              "c": "#C1272D",
+              "pct": "2–5%",
+              "u": {
+                "ar": "من قيمة الرحلة",
+                "en": "of trip value"
+              },
+              "kind": {
+                "ar": "فينتج للسياحة · سياحة داخلية وخارجية",
+                "en": "Vantage Travel · domestic & international"
+              },
+              "p": {
+                "ar": "فينتج للسياحة شركة متخصصة في السياحة الداخلية والخارجية، وحجز الفنادق ورحلات الطيران، والمواصلات الداخلية في المناطق السياحية.",
+                "en": "Vantage Travel specialises in domestic and international tourism, hotel and flight bookings, and internal transport within tourist areas."
+              },
+              "r": [
+                [
+                  "✓",
+                  {
+                    "ar": "تخفيض من 2% إلى 5% من قيمة الرحلة طبقا للشروط",
+                    "en": "2% to 5% off the trip value, subject to terms"
+                  }
+                ],
+                [
+                  "✓",
+                  {
+                    "ar": "حجز فنادق ورحلات طيران ومواصلات داخلية في المناطق السياحية",
+                    "en": "Hotels, flights and internal transport in tourist areas"
+                  }
+                ],
+                [
+                  "☎",
+                  {
+                    "ar": "مدير الحساب: أ/ أحمد مرسال — 01116111474",
+                    "en": "Account manager: Ahmed Morsal — 01116111474"
+                  }
+                ],
+                [
+                  "✓",
+                  {
+                    "ar": "تقدر تتصل بيه للاستفسار عن الرحلات والأسعار والحصول على التخفيض",
+                    "en": "Call him for trips, prices and to claim the discount"
+                  }
+                ]
+              ],
+              "links": [
+                {
+                  "t": {
+                    "ar": "الموقع الإلكتروني",
+                    "en": "Website"
+                  },
+                  "u": "https://www.vantage-travels.net/"
+                },
+                {
+                  "t": {
+                    "ar": "اتصال: 01116111474",
+                    "en": "Call 01116111474"
+                  },
+                  "u": "tel:01116111474",
+                  "ghost": 1
+                }
+              ],
+              "end": null
+            }
+          ]
+        },
+        {
+          "id": "books",
+          "c": "#6D1B9A",
+          "ic": "book",
+          "t": {
+            "ar": "كتب ومكتبات",
+            "en": "Books & bookstores"
+          },
+          "d": {
+            "ar": "تخفيضات على الكتب والأدوات المكتبية من شريك المعرفة.",
+            "en": "Discounts on books and stationery from our knowledge partner."
+          },
+          "n": {
+            "ar": "شريك واحد",
+            "en": "1 partner"
+          },
+          "offers": [
+            {
+              "n": "Diwan",
+              "logo": "L.diwan",
+              "img": "deal_diwan",
+              "c": "#F15A24",
+              "pct": "10%",
+              "u": {
+                "ar": "على الكتب والأدوات",
+                "en": "on books & stationery"
+              },
+              "kind": {
+                "ar": "ديوان · مكتبات وكتب · فروع وأونلاين",
+                "en": "Diwan · bookstores · branches & online"
+              },
+              "p": {
+                "ar": "شراكة بين بي تك وديوان بتخليك أقرب لعالم المعرفة. التخفيض متاح ليك ولعيلتك في فروع ديوان وعلى المتجر الإلكتروني، وبالإضافة للتخفيض، كتب جديدة واختيارات مختلفة من دار نشر ديوان بتتوفر في مكتبة The Mind Hub.",
+                "en": "A partnership between B.Tech and Diwan. The discount applies for you and your family in Diwan branches and online. On top of that, new titles and selections from Diwan's publishing house are available in The Mind Hub library."
+              },
+              "r": [
+                [
+                  "10%",
+                  {
+                    "ar": "على الكتب والأدوات المكتبية ومنتجات الـ Lifestyle",
+                    "en": "off books, stationery and Lifestyle products"
+                  }
+                ],
+                [
+                  "✓",
+                  {
+                    "ar": "في جميع فروع ديوان وعلى المتجر الإلكتروني",
+                    "en": "At all Diwan branches and online"
+                  }
+                ],
+                [
+                  "✓",
+                  {
+                    "ar": "كتب جديدة واختيارات من دار نشر ديوان في مكتبة The Mind Hub",
+                    "en": "New titles from Diwan's publishing house in The Mind Hub"
+                  }
+                ],
+                [
+                  "✓",
+                  {
+                    "ar": "أنشطة وفعاليات قراءة داخل المقر",
+                    "en": "Reading activities and events at the head office"
+                  }
+                ]
+              ],
+              "steps": [
+                {
+                  "ar": "أونلاين: سجّل على منصة ديوان باستخدام إيميل بي تك، والتخفيض بيتفعل على حسابك",
+                  "en": "Online: register on the Diwan platform with your B.Tech email and the discount is applied to your account"
+                },
+                {
+                  "ar": "في الفروع: استخدم الـ ID بتاع بي تك عند الشراء من أي فرع من مكتبات ديوان",
+                  "en": "In store: show your B.Tech ID when buying at any Diwan branch"
+                }
+              ],
+              "codeNote": {
+                "ar": "التخفيض صالح لمدة 6 شهور، وتقدر تجدد المدة بعد انتهائها عن طريق إعادة التسجيل بإيميل بي تك.",
+                "en": "The discount is valid for 6 months and can be renewed by registering again with your B.Tech email."
+              },
+              "links": [
+                {
+                  "t": {
+                    "ar": "موقع ديوان",
+                    "en": "Diwan website"
+                  },
+                  "u": "https://diwanegypt.com/"
+                }
+              ],
+              "end": null
+            }
+          ]
+        },
+        {
+          "id": "kids",
+          "c": "#5B21B6",
+          "ic": "kid",
+          "t": {
+            "ar": "مزايا أبناء العاملين",
+            "en": "Employees' children"
+          },
+          "d": {
+            "ar": "تخفيضات على البرامج التعليمية والأنشطة الخاصة بالأطفال.",
+            "en": "Discounts on learning programmes and activities for children."
+          },
+          "n": {
+            "ar": "شريكان",
+            "en": "2 partners"
+          },
+          "offers": [
+            {
+              "n": "3C Coding School",
+              "logo": "L.c3",
+              "img": "deal_3c",
+              "c": "#6D46B8",
+              "pct": "50%",
+              "u": {
+                "ar": "على الاشتراك",
+                "en": "off enrolment"
+              },
+              "kind": {
+                "ar": "مركز تدريب معتمد · برمجة وذكاء اصطناعي",
+                "en": "Accredited centre · coding & AI"
+              },
+              "p": {
+                "ar": "مركز معتمد بيعلّم الأطفال البرمجة والذكاء الاصطناعي بأسلوب عملي مناسب لسنهم.",
+                "en": "An accredited centre teaching children coding and AI in a hands-on, age-appropriate way."
+              },
+              "r": [
+                [
+                  "✓",
+                  {
+                    "ar": "من 6 إلى 14 سنة",
+                    "en": "Ages 6 to 14"
+                  }
+                ],
+                [
+                  "✓",
+                  {
+                    "ar": "برمجة وذكاء اصطناعي",
+                    "en": "Coding and artificial intelligence"
+                  }
+                ]
+              ],
+              "end": "2026-12-31"
+            },
+            {
+              "n": "ThinkTree Chess Academy",
+              "logo": "L.chess",
+              "img": "deal_chess",
+              "c": "#3E8E41",
+              "pct": "20%",
+              "u": {
+                "ar": "على رسوم التدريب",
+                "en": "off training fees"
+              },
+              "kind": {
+                "ar": "أكاديمية شطرنج · تدريب أونلاين",
+                "en": "Chess academy · online training"
+              },
+              "p": {
+                "ar": "مؤسسة تدريبية متخصصة في تعليم الشطرنج بأحدث الأساليب التربوية. الأكاديمية بتقدم تجربة تعليمية متكاملة بتطوّر المهارات الشخصية والقدرات العملية من خلال لعبة الشطرنج، مع التركيز على تنمية مهارات التخطيط والتحليل.",
+                "en": "A training institution specialising in chess using modern teaching methods. It offers a complete learning experience that develops personal and practical skills through chess, with a focus on planning and analysis."
+              },
+              "r": [
+                [
+                  "✓",
+                  {
+                    "ar": "جلسة تدريبية أونلاين مرة واحدة أسبوعيا",
+                    "en": "One online session per week"
+                  }
+                ],
+                [
+                  "✓",
+                  {
+                    "ar": "الدورة بتبدأ بتقييم مبدئي لتحديد مستواك ووضع خطة تعليمية مناسبة",
+                    "en": "Starts with an assessment to set your level and learning plan"
+                  }
+                ],
+                [
+                  "✓",
+                  {
+                    "ar": "مجموعات خاصة بالكبار لموظفي بي تك الراغبين في الالتحاق",
+                    "en": "Adults-only groups for B.Tech employees who wish to join"
+                  }
+                ],
+                [
+                  "✓",
+                  {
+                    "ar": "التخفيض حصري لموظفي بي تك وأبنائهم لمدة 6 أشهر من تاريخ إعلان الشراكة",
+                    "en": "Exclusive to B.Tech employees and their children for 6 months from the partnership announcement"
+                  }
+                ]
+              ],
+              "code": "BTECHTT20",
+              "codeNote": {
+                "ar": "تواصل مع الأكاديمية واستخدم الكود عند الحجز",
+                "en": "Contact the academy and use this code when booking"
+              },
+              "links": [
+                {
+                  "t": "LinkedIn",
+                  "u": "https://www.linkedin.com/company/thinktree146/"
+                },
+                {
+                  "t": "Facebook",
+                  "u": "https://www.facebook.com/profile.php?id=61576016108056",
+                  "ghost": 1
+                },
+                {
+                  "t": "Instagram",
+                  "u": "https://www.instagram.com/thinktree_chess",
+                  "ghost": 1
+                }
+              ],
+              "end": "2026-12-31"
+            }
+          ]
+        },
+        {
+          "id": "insure",
+          "c": "#3B1E8A",
+          "ic": "shield",
+          "t": {
+            "ar": "تأمين السيارات والطبي الفردي",
+            "en": "Car & individual medical insurance"
+          },
+          "d": {
+            "ar": "تخفيضات على وثائق التأمين الفردية من خلال وسيط مرخص.",
+            "en": "Discounts on individual insurance policies through a licensed broker."
+          },
+          "n": {
+            "ar": "شريك واحد",
+            "en": "1 partner"
+          },
+          "offers": [
+            {
+              "n": "Amenli",
+              "logo": "L.amenli",
+              "img": "deal_amenli",
+              "c": "#17BEBB",
+              "pct": "10%",
+              "u": {
+                "ar": "على تأمين السيارات",
+                "en": "on car insurance"
+              },
+              "kind": {
+                "ar": "أمنلي · وساطة تأمين رقمية مرخصة",
+                "en": "Amenli · licensed digital insurance broker"
+              },
+              "p": {
+                "ar": "أمنلي شركة وساطة تأمين رقمية مرخصة من الهيئة العامة للرقابة المالية منذ 2019، وبتشتغل كوسيط بين العميل وشركات التأمين، وعندها تعاقدات مع 26 شركة تأمين في السوق من بينها ميتلايف وأليانز وأكسا. كل الخدمة بتتم من خلال منصة إلكترونية تشمل عروض الأسعار والشراء ومتابعة التعويضات.",
+                "en": "Amenli is a digital insurance broker, licensed by the FRA since 2019, working between you and the insurers. It has agreements with 26 insurance companies including MetLife, Allianz and AXA. Everything runs on one online platform: quotes, purchase and claims follow-up."
+              },
+              "r": [
+                [
+                  "10%",
+                  {
+                    "ar": "تخفيض على وثائق تأمين السيارات الفردية",
+                    "en": "off individual car insurance policies"
+                  }
+                ],
+                [
+                  "5%",
+                  {
+                    "ar": "تخفيض على وثائق التأمين الطبي الفردية",
+                    "en": "off individual medical insurance policies"
+                  }
+                ],
+                [
+                  "!",
+                  {
+                    "ar": "التخفيض لموظفي بي تك فقط ولا يُجمع مع أي عرض آخر من أمنلي",
+                    "en": "For B.Tech employees only and cannot be combined with any other Amenli offer"
+                  }
+                ],
+                [
+                  "✓",
+                  {
+                    "ar": "مفيش أي تكلفة أو التزام مالي أو إداري على الشركة",
+                    "en": "No cost or financial/administrative obligation on the company"
+                  }
+                ]
+              ],
+              "steps": [
+                {
+                  "ar": "اضغط على الرابط المناسب ليك: تأمين سيارات أو تأمين طبي فردي",
+                  "en": "Open the right link for you: car or individual medical insurance"
+                },
+                {
+                  "ar": "سجّل بياناتك، فتظهر لك عروض أسعار فورية من عدة شركات تأمين بسعر التخفيض الخاص ببي تك",
+                  "en": "Enter your details and get instant quotes from several insurers at the B.Tech discounted rate"
+                },
+                {
+                  "ar": "اختر الوثيقة المناسبة وسدد قيمتها، والتقسيط متاح من خلال شركات الدفع الآجل",
+                  "en": "Pick the policy that suits you and pay. Instalments are available through buy-now-pay-later providers"
+                },
+                {
+                  "ar": "فريق أمنلي بيستكمل إجراءات إصدار الوثيقة ويتابع التعويضات معاك مباشرة",
+                  "en": "The Amenli team issues the policy and follows up on claims with you directly"
+                }
+              ],
+              "links": [
+                {
+                  "t": {
+                    "ar": "تخفيض تأمين السيارات",
+                    "en": "Car insurance discount"
+                  },
+                  "u": "https://qe.amenli.com/?prm=e0icjz"
+                },
+                {
+                  "t": {
+                    "ar": "تخفيض التأمين الطبي الفردي",
+                    "en": "Individual medical discount"
+                  },
+                  "u": "https://qe.amenli.com/forms/8b2c9eae-0a99-465e-b940-92652ec91982",
+                  "ghost": 1
+                }
+              ],
+              "end": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medical",
+      "c": "#2D017F",
+      "c2": "#5B21B6",
+      "cat": "care",
+      "feat": 1,
+      "ic": "health",
+      "wide": 1,
+      "t": {
+        "ar": "التأمين الطبي",
+        "en": "Medical Insurance"
+      },
+      "intro": {
+        "ar": "تغطية طبية متكاملة ليك ولأسرتك، والعقد بيتجدد سنويا في منتصف ديسمبر.",
+        "en": "Full medical cover for you and your family. The policy renews every year in mid-December."
+      },
+      "children": [
+        {
+          "id": "med-emp",
+          "c": "#2D017F",
+          "ic": "health",
+          "t": {
+            "ar": "التأمين الطبي للموظف",
+            "en": "Employee cover"
+          },
+          "d": {
+            "ar": "اختر كارتك وشوف جدول المزايا بالتفصيل.",
+            "en": "Pick your card and see the full table of benefits."
+          },
+          "n": {
+            "ar": "جدول المزايا",
+            "en": "Table of benefits"
+          },
+          "lead": {
+            "ar": "جدول المزايا وحدود التغطية الخاصة بخطتك.",
+            "en": "The table of benefits and cover limits for your plan."
+          },
+          "cards": [
+            {
+              "id": "emp-diamond",
+              "tier": "A",
+              "kind": "diamond",
+              "t": {
+                "ar": "الكارت الماسي",
+                "en": "Diamond card"
+              },
+              "sub": {
+                "ar": "شبكة Golden · حد 200,000",
+                "en": "Golden network · 200,000 limit"
+              },
+              "c": "#A8821F",
+              "blocks": [
+                {
+                  "p": {
+                    "ar": "بي تك بتوفر تغطية طبية متكاملة لكل موظفيها بالتعاون مع أفضل شركات التأمين الطبي، والعقد بيتجدد سنويا في منتصف شهر ديسمبر.",
+                    "en": "B.Tech provides full medical cover for all employees through leading insurers. The policy renews annually in mid-December."
+                  },
+                  "facts": [
+                    {
+                      "ar": "الكارت الطبي الإلكتروني بيصدر خلال 30 إلى 45 يوم من تاريخ التعيين",
+                      "en": "The e-card is issued within 30 to 45 days of your hire date"
+                    },
+                    {
+                      "ar": "عند تفعيل الكارت بيوصلك إيميل ترحيبي على بريد العمل بكل التفاصيل",
+                      "en": "Once activated, a welcome email with full details arrives at your work address"
+                    }
+                  ],
+                  "img": "medical_card"
+                },
+                {
+                  "h": {
+                    "ar": "جدول المزايا 2026 — الكارت الماسي",
+                    "en": "Table of benefits 2026 — Diamond card"
+                  },
+                  "kv": [
+                    [
+                      "الحد الأقصى للمزايا السنوية لكل فرد",
+                      "Annual benefits limit per person",
+                      "200,000"
+                    ],
+                    [
+                      "النطاق الجغرافي للتغطية",
+                      "Geographic scope of cover",
+                      "مصر|Egypt"
+                    ],
+                    [
+                      "مستوى الشبكة الطبية",
+                      "Medical network level",
+                      "Golden"
+                    ],
+                    [
+                      "الإقامة",
+                      "Accommodation",
+                      "غرفة فردية|Single Room"
+                    ],
+                    [
+                      "العلاج الداخلي بالمستشفيات والطوارئ",
+                      "In-patient hospital care & emergency",
+                      "100%"
+                    ],
+                    [
+                      "العلاج في العيادات الخارجية",
+                      "Out-patient care",
+                      "100%"
+                    ],
+                    [
+                      "الأدوية",
+                      "Pharmacy",
+                      "80%"
+                    ],
+                    [
+                      "الأشعة والتحاليل",
+                      "Radiology & laboratory",
+                      "100%"
+                    ],
+                    [
+                      "الحد الأقصى لخدمات الأسنان",
+                      "Dental services limit",
+                      "3,500"
+                    ],
+                    [
+                      "الحد الأقصى للبصريات (نظارة بالكشف كل عامين)",
+                      "Optical limit (glasses with eye test every two years)",
+                      "3,500"
+                    ],
+                    [
+                      "العلاج الطبيعي",
+                      "Physiotherapy",
+                      "100%"
+                    ],
+                    [
+                      "خدمات الحمل والولادة",
+                      "Maternity services",
+                      "لا يوجد|Not covered"
+                    ],
+                    [
+                      "الحد الأقصى لتغطية الحالات السابقة للتعاقد لكل فرد سنويا",
+                      "Pre-existing conditions limit, per person per year",
+                      "200,000"
+                    ]
+                  ]
+                },
+                {
+                  "h": {
+                    "ar": "ميزة إضافية للكارت الماسي",
+                    "en": "Extra Diamond benefit"
+                  },
+                  "p": {
+                    "ar": "الشركة بتتحمل تكلفة إضافة فرد واحد من عائلتك للتأمين الطبي الخاص بالأسر بالكامل، وأي فرد إضافي بعد كده بتتخصم تكلفته من الراتب الشهري.",
+                    "en": "The company covers the cost of adding one family member to the family medical scheme in full. Any additional member is deducted from your monthly salary."
+                  }
+                },
+                {
+                  "h": {
+                    "ar": "شروط عامة",
+                    "en": "General conditions"
+                  },
+                  "facts": [
+                    {
+                      "ar": "البصريات: كشف نظر مرة واحدة سنويا، ونظارة أو عدسات لاصقة كل سنتين، وكشف النظر مغطى من الحد السنوي للبصريات.",
+                      "en": "Optical: one eye test a year, and glasses or contact lenses every two years. The eye test is paid from the annual optical limit."
+                    },
+                    {
+                      "ar": "أدوية الأسنان مغطاة من الحد الأقصى السنوي للفرد بنفس نسبة تحمل أدوية العيادات الخارجية.",
+                      "en": "Dental medication is covered from the annual individual limit at the same rate as out-patient medication."
+                    },
+                    {
+                      "ar": "خدمات الأسنان والبصريات تتم مباشرة بكارت التأمين بعد الحصول على موافقة مسبقة من الشركة.",
+                      "en": "Dental and optical services are settled directly with the insurance card after prior approval."
+                    },
+                    {
+                      "ar": "العلاج الطبيعي: الجلسات التي يقدمها أخصائي علاج طبيعي بتحويل من جراح عظام أو جراح أو أخصائي مخ وأعصاب.",
+                      "en": "Physiotherapy: sessions delivered by a physiotherapist on referral from an orthopaedic surgeon, a surgeon or a neurologist."
+                    }
+                  ]
+                },
+                {
+                  "cta": {
+                    "ar": "تقدر تعرف معلومات إضافة أفراد أسرتك للتأمين الطبي من هنا.",
+                    "en": "You can find out how to add your family to the medical scheme here."
+                  },
+                  "goto": "med-fam",
+                  "btn": {
+                    "ar": "التأمين الطبي للأسرة",
+                    "en": "Family cover"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "emp-gold",
+              "tier": "B",
+              "kind": "gold",
+              "t": {
+                "ar": "الكارت الذهبي",
+                "en": "Gold card"
+              },
+              "sub": {
+                "ar": "شبكة Golden · حد 150,000",
+                "en": "Golden network · 150,000 limit"
+              },
+              "c": "#A8821F",
+              "blocks": [
+                {
+                  "p": {
+                    "ar": "بي تك بتوفر تغطية طبية متكاملة لكل موظفيها بالتعاون مع أفضل شركات التأمين الطبي، والعقد بيتجدد سنويا في منتصف شهر ديسمبر.",
+                    "en": "B.Tech provides full medical cover for all employees through leading insurers. The policy renews annually in mid-December."
+                  },
+                  "facts": [
+                    {
+                      "ar": "الكارت الطبي الإلكتروني بيصدر خلال 30 إلى 45 يوم من تاريخ التعيين",
+                      "en": "The e-card is issued within 30 to 45 days of your hire date"
+                    },
+                    {
+                      "ar": "عند تفعيل الكارت بيوصلك إيميل ترحيبي على بريد العمل بكل التفاصيل",
+                      "en": "Once activated, a welcome email with full details arrives at your work address"
+                    }
+                  ],
+                  "img": "medical_card"
+                },
+                {
+                  "h": {
+                    "ar": "جدول المزايا 2026 — الكارت الذهبي",
+                    "en": "Table of benefits 2026 — Gold card"
+                  },
+                  "kv": [
+                    [
+                      "الحد الأقصى للمزايا السنوية لكل فرد",
+                      "Annual benefits limit per person",
+                      "150,000"
+                    ],
+                    [
+                      "النطاق الجغرافي للتغطية",
+                      "Geographic scope of cover",
+                      "مصر|Egypt"
+                    ],
+                    [
+                      "مستوى الشبكة الطبية",
+                      "Medical network level",
+                      "Golden"
+                    ],
+                    [
+                      "الإقامة",
+                      "Accommodation",
+                      "غرفة فردية|Single Room"
+                    ],
+                    [
+                      "العلاج الداخلي بالمستشفيات والطوارئ",
+                      "In-patient hospital care & emergency",
+                      "100%"
+                    ],
+                    [
+                      "العلاج في العيادات الخارجية",
+                      "Out-patient care",
+                      "80%"
+                    ],
+                    [
+                      "الأدوية",
+                      "Pharmacy",
+                      "80%"
+                    ],
+                    [
+                      "الأشعة والتحاليل",
+                      "Radiology & laboratory",
+                      "80%"
+                    ],
+                    [
+                      "الحد الأقصى لخدمات الأسنان",
+                      "Dental services limit",
+                      "2,500"
+                    ],
+                    [
+                      "الحد الأقصى للبصريات (نظارة بالكشف كل عامين)",
+                      "Optical limit (glasses with eye test every two years)",
+                      "2,500"
+                    ],
+                    [
+                      "العلاج الطبيعي",
+                      "Physiotherapy",
+                      "80%"
+                    ],
+                    [
+                      "خدمات الحمل والولادة",
+                      "Maternity services",
+                      "لا يوجد|Not covered"
+                    ],
+                    [
+                      "الحد الأقصى لتغطية الحالات السابقة للتعاقد لكل فرد سنويا",
+                      "Pre-existing conditions limit, per person per year",
+                      "150,000"
+                    ]
+                  ]
+                },
+                {
+                  "h": {
+                    "ar": "شروط عامة",
+                    "en": "General conditions"
+                  },
+                  "facts": [
+                    {
+                      "ar": "البصريات: كشف نظر مرة واحدة سنويا، ونظارة أو عدسات لاصقة كل سنتين، وكشف النظر مغطى من الحد السنوي للبصريات.",
+                      "en": "Optical: one eye test a year, and glasses or contact lenses every two years. The eye test is paid from the annual optical limit."
+                    },
+                    {
+                      "ar": "أدوية الأسنان مغطاة من الحد الأقصى السنوي للفرد بنفس نسبة تحمل أدوية العيادات الخارجية.",
+                      "en": "Dental medication is covered from the annual individual limit at the same rate as out-patient medication."
+                    },
+                    {
+                      "ar": "خدمات الأسنان والبصريات تتم مباشرة بكارت التأمين بعد الحصول على موافقة مسبقة من الشركة.",
+                      "en": "Dental and optical services are settled directly with the insurance card after prior approval."
+                    },
+                    {
+                      "ar": "العلاج الطبيعي: الجلسات التي يقدمها أخصائي علاج طبيعي بتحويل من جراح عظام أو جراح أو أخصائي مخ وأعصاب.",
+                      "en": "Physiotherapy: sessions delivered by a physiotherapist on referral from an orthopaedic surgeon, a surgeon or a neurologist."
+                    }
+                  ]
+                },
+                {
+                  "cta": {
+                    "ar": "تقدر تعرف معلومات إضافة أفراد أسرتك للتأمين الطبي من هنا.",
+                    "en": "You can find out how to add your family to the medical scheme here."
+                  },
+                  "goto": "med-fam",
+                  "btn": {
+                    "ar": "التأمين الطبي للأسرة",
+                    "en": "Family cover"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "emp-silver",
+              "tier": "C",
+              "kind": "silver",
+              "t": {
+                "ar": "الكارت الفضي",
+                "en": "Silver card"
+              },
+              "sub": {
+                "ar": "شبكة Silver · حد 100,000",
+                "en": "Silver network · 100,000 limit"
+              },
+              "c": "#8A9099",
+              "blocks": [
+                {
+                  "p": {
+                    "ar": "بي تك بتوفر تغطية طبية متكاملة لكل موظفيها بالتعاون مع أفضل شركات التأمين الطبي، والعقد بيتجدد سنويا في منتصف شهر ديسمبر.",
+                    "en": "B.Tech provides full medical cover for all employees through leading insurers. The policy renews annually in mid-December."
+                  },
+                  "facts": [
+                    {
+                      "ar": "الكارت الطبي الإلكتروني بيصدر خلال 60 إلى 70 يوم من تاريخ التعيين",
+                      "en": "The e-card is issued within 60 to 70 days of your hire date"
+                    },
+                    {
+                      "ar": "عند تفعيل الكارت بيوصلك إيميل ترحيبي على بريد العمل بكل التفاصيل",
+                      "en": "Once activated, a welcome email with full details arrives at your work address"
+                    }
+                  ],
+                  "img": "medical_card"
+                },
+                {
+                  "h": {
+                    "ar": "جدول المزايا 2026 — الكارت الفضي",
+                    "en": "Table of benefits 2026 — Silver card"
+                  },
+                  "kv": [
+                    [
+                      "الحد الأقصى للمزايا السنوية لكل فرد",
+                      "Annual benefits limit per person",
+                      "100,000"
+                    ],
+                    [
+                      "النطاق الجغرافي للتغطية",
+                      "Geographic scope of cover",
+                      "مصر|Egypt"
+                    ],
+                    [
+                      "مستوى الشبكة الطبية",
+                      "Medical network level",
+                      "Silver"
+                    ],
+                    [
+                      "الإقامة",
+                      "Accommodation",
+                      "غرفة فردية|Single Room"
+                    ],
+                    [
+                      "العلاج الداخلي بالمستشفيات والطوارئ",
+                      "In-patient hospital care & emergency",
+                      "100%"
+                    ],
+                    [
+                      "العلاج في العيادات الخارجية",
+                      "Out-patient care",
+                      "100%"
+                    ],
+                    [
+                      "الأدوية",
+                      "Pharmacy",
+                      "80%"
+                    ],
+                    [
+                      "الأشعة والتحاليل",
+                      "Radiology & laboratory",
+                      "100%"
+                    ],
+                    [
+                      "الحد الأقصى لخدمات الأسنان",
+                      "Dental services limit",
+                      "1,000"
+                    ],
+                    [
+                      "الحد الأقصى للبصريات (نظارة بالكشف كل عامين)",
+                      "Optical limit (glasses with eye test every two years)",
+                      "1,000"
+                    ],
+                    [
+                      "العلاج الطبيعي",
+                      "Physiotherapy",
+                      "100%"
+                    ],
+                    [
+                      "خدمات الحمل والولادة",
+                      "Maternity services",
+                      "لا يوجد|Not covered"
+                    ],
+                    [
+                      "الحد الأقصى لتغطية الحالات السابقة للتعاقد لكل فرد سنويا",
+                      "Pre-existing conditions limit, per person per year",
+                      "100,000"
+                    ]
+                  ]
+                },
+                {
+                  "h": {
+                    "ar": "شروط عامة",
+                    "en": "General conditions"
+                  },
+                  "facts": [
+                    {
+                      "ar": "البصريات: كشف نظر مرة واحدة سنويا، ونظارة أو عدسات لاصقة كل سنتين، وكشف النظر مغطى من الحد السنوي للبصريات.",
+                      "en": "Optical: one eye test a year, and glasses or contact lenses every two years. The eye test is paid from the annual optical limit."
+                    },
+                    {
+                      "ar": "أدوية الأسنان مغطاة من الحد الأقصى السنوي للفرد بنفس نسبة تحمل أدوية العيادات الخارجية.",
+                      "en": "Dental medication is covered from the annual individual limit at the same rate as out-patient medication."
+                    },
+                    {
+                      "ar": "خدمات الأسنان والبصريات تتم مباشرة بكارت التأمين بعد الحصول على موافقة مسبقة من الشركة.",
+                      "en": "Dental and optical services are settled directly with the insurance card after prior approval."
+                    },
+                    {
+                      "ar": "العلاج الطبيعي: الجلسات التي يقدمها أخصائي علاج طبيعي بتحويل من جراح عظام أو جراح أو أخصائي مخ وأعصاب.",
+                      "en": "Physiotherapy: sessions delivered by a physiotherapist on referral from an orthopaedic surgeon, a surgeon or a neurologist."
+                    }
+                  ]
+                },
+                {
+                  "cta": {
+                    "ar": "تقدر تعرف معلومات إضافة أفراد أسرتك للتأمين الطبي من هنا.",
+                    "en": "You can find out how to add your family to the medical scheme here."
+                  },
+                  "goto": "med-fam",
+                  "btn": {
+                    "ar": "التأمين الطبي للأسرة",
+                    "en": "Family cover"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "med-fam",
+          "c": "#6B1299",
+          "ic": "hands",
+          "t": {
+            "ar": "التأمين الطبي للأسرة",
+            "en": "Family cover"
+          },
+          "d": {
+            "ar": "الاشتراك، التكلفة الشهرية، ومواعيد الإضافة.",
+            "en": "Enrolment, monthly cost and joining windows."
+          },
+          "n": {
+            "ar": "تفاصيل الاشتراك",
+            "en": "Enrolment details"
+          },
+          "lead": {
+            "ar": "كارت الأسرة بيبقى نفس كارت الموظف، وده جدول المزايا والتكلفة الخاصة بخطتك.",
+            "en": "The family card matches the employee's card. Below are the benefits and cost for your plan."
+          },
+          "cards": [
+            {
+              "id": "fam-diamond",
+              "tier": "A",
+              "kind": "diamond",
+              "t": {
+                "ar": "الكارت الماسي",
+                "en": "Diamond card"
+              },
+              "sub": {
+                "ar": "الفرد الأول على حساب الشركة",
+                "en": "First member on the company"
+              },
+              "c": "#A8821F",
+              "blocks": [
+                {
+                  "p": {
+                    "ar": "حاملو الكارت الماسي بيحقّ لهم إضافة فرد واحد من العائلة للتأمين الطبي الخاص بالأسر، والشركة بتتحمل تكلفة الفرد الأول بالكامل. أي فرد إضافي بعد كده بتتخصم تكلفته من الراتب الشهري. كارت الأسرة التابع للكارت الماسي هو نفس الكارت العائلي الخاص بالكارت الذهبي بكل تفاصيله.",
+                    "en": "Diamond card holders may add one family member to the family medical scheme, with the company covering the first member in full. Any additional member is deducted from your monthly salary. The Diamond family card is identical to the Gold family card in every detail."
+                  }
+                },
+                {
+                  "h": {
+                    "ar": "جدول مزايا الأسرة 2026 — الكارت الماسي",
+                    "en": "Family benefits 2026 — Diamond card"
+                  },
+                  "kv": [
+                    [
+                      "تكلفة إضافة الفرد الأول",
+                      "Cost of the first member",
+                      "تتحملها الشركة بالكامل|Fully covered by the company"
+                    ],
+                    [
+                      "الحد الأقصى للمزايا السنوية لكل فرد",
+                      "Annual benefits limit per person",
+                      "100,000"
+                    ],
+                    [
+                      "النطاق الجغرافي للتغطية",
+                      "Geographic scope of cover",
+                      "مصر|Egypt"
+                    ],
+                    [
+                      "مستوى الشبكة الطبية",
+                      "Medical network level",
+                      "Golden"
+                    ],
+                    [
+                      "الإقامة",
+                      "Accommodation",
+                      "غرفة فردية|Single Room"
+                    ],
+                    [
+                      "العلاج الداخلي بالمستشفيات والطوارئ",
+                      "In-patient hospital care & emergency",
+                      "100%"
+                    ],
+                    [
+                      "العلاج في العيادات الخارجية",
+                      "Out-patient care",
+                      "80%"
+                    ],
+                    [
+                      "الأدوية",
+                      "Pharmacy",
+                      "80%"
+                    ],
+                    [
+                      "الأشعة والتحاليل",
+                      "Radiology & laboratory",
+                      "80%"
+                    ],
+                    [
+                      "الحد الأقصى لخدمات الأسنان",
+                      "Dental services limit",
+                      "1,000"
+                    ],
+                    [
+                      "الحد الأقصى للبصريات (نظارة بالكشف كل عامين)",
+                      "Optical limit (glasses with eye test every two years)",
+                      "1,000"
+                    ],
+                    [
+                      "العلاج الطبيعي",
+                      "Physiotherapy",
+                      "80%"
+                    ],
+                    [
+                      "خدمات الحمل والولادة",
+                      "Maternity services",
+                      "لا يوجد|Not covered"
+                    ],
+                    [
+                      "الحد الأقصى لتغطية الحالات السابقة للتعاقد لكل فرد سنويا",
+                      "Pre-existing conditions limit, per person per year",
+                      "100,000"
+                    ]
+                  ]
+                },
+                {
+                  "h": {
+                    "ar": "شروط عامة",
+                    "en": "General conditions"
+                  },
+                  "facts": [
+                    {
+                      "ar": "البصريات: كشف نظر مرة واحدة سنويا، ونظارة أو عدسات لاصقة كل سنتين، وكشف النظر مغطى من الحد السنوي للبصريات.",
+                      "en": "Optical: one eye test a year, and glasses or contact lenses every two years. The eye test is paid from the annual optical limit."
+                    },
+                    {
+                      "ar": "أدوية الأسنان مغطاة من الحد الأقصى السنوي للفرد بنفس نسبة تحمل أدوية العيادات الخارجية.",
+                      "en": "Dental medication is covered from the annual individual limit at the same rate as out-patient medication."
+                    },
+                    {
+                      "ar": "خدمات الأسنان والبصريات تتم مباشرة بكارت التأمين بعد الحصول على موافقة مسبقة من الشركة.",
+                      "en": "Dental and optical services are settled directly with the insurance card after prior approval."
+                    },
+                    {
+                      "ar": "العلاج الطبيعي: الجلسات التي يقدمها أخصائي علاج طبيعي بتحويل من جراح عظام أو جراح أو أخصائي مخ وأعصاب.",
+                      "en": "Physiotherapy: sessions delivered by a physiotherapist on referral from an orthopaedic surgeon, a surgeon or a neurologist."
+                    }
+                  ]
+                },
+                {
+                  "h": {
+                    "ar": "مواعيد الاشتراك",
+                    "en": "When you can join"
+                  },
+                  "facts": [
+                    {
+                      "ar": "الموظفون الجدد: في أي وقت خلال أول شهرين من تاريخ التعيين",
+                      "en": "New joiners: any time within the first two months of hire"
+                    },
+                    {
+                      "ar": "حديثو الزواج: إضافة الزوج أو الزوجة خلال أول شهر من تاريخ عقد الزواج",
+                      "en": "Newly married: add your spouse within one month of the marriage date"
+                    },
+                    {
+                      "ar": "المواليد الجدد: إضافة المولود خلال أول شهرين من تاريخ الولادة",
+                      "en": "Newborns: add your baby within the first two months from the date of birth"
+                    },
+                    {
+                      "ar": "بعد انتهاء المهلة: الانضمام في موعد التجديد السنوي في ديسمبر فقط",
+                      "en": "After that: joining is only possible at the annual December renewal"
+                    }
+                  ]
+                },
+                {
+                  "cta": {
+                    "ar": "لإضافة فرد من أسرتك للتأمين الطبي اضغط هنا. كل اللي محتاجه هو الرقم القومي للفرد اللي هيتم إضافته.",
+                    "en": "To add a family member to the medical scheme, click here. All you need is the national ID of the person being added."
+                  },
+                  "href": "https://forms.cloud.microsoft/r/YaV8Q91fxg?origin=lprLink",
+                  "btn": {
+                    "ar": "إضافة فرد أسرة",
+                    "en": "Add a family member"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "fam-gold",
+              "tier": "B",
+              "kind": "gold",
+              "t": {
+                "ar": "الكارت الذهبي",
+                "en": "Gold card"
+              },
+              "sub": {
+                "ar": "1,081 جنيه شهريا للفرد",
+                "en": "EGP 1,081 per person / month"
+              },
+              "c": "#A8821F",
+              "blocks": [
+                {
+                  "p": {
+                    "ar": "مع كل تجديد في منتصف ديسمبر، الشركة بتتيح للموظفين الاشتراك في التأمين الطبي الخاص بالأسرة، ويشمل الزوج أو الزوجة والأبناء فقط. تكلفة التأمين بتتخصم شهريا من الراتب مقابل تغطية طبية متكاملة لأفراد الأسرة المدرجين على وثيقة التأمين.",
+                    "en": "At each renewal in mid-December, employees may enrol their family. Cover is limited to a spouse and children. The cost is deducted monthly from your salary in return for full cover for the family members listed on the policy."
+                  }
+                },
+                {
+                  "h": {
+                    "ar": "جدول مزايا الأسرة 2026 — الكارت الذهبي",
+                    "en": "Family benefits 2026 — Gold card"
+                  },
+                  "kv": [
+                    [
+                      "تكلفة إضافة الفرد شهريا",
+                      "Monthly cost per person",
+                      "1,081 جنيه|EGP 1,081"
+                    ],
+                    [
+                      "الحد الأقصى للمزايا السنوية لكل فرد",
+                      "Annual benefits limit per person",
+                      "100,000"
+                    ],
+                    [
+                      "النطاق الجغرافي للتغطية",
+                      "Geographic scope of cover",
+                      "مصر|Egypt"
+                    ],
+                    [
+                      "مستوى الشبكة الطبية",
+                      "Medical network level",
+                      "Golden"
+                    ],
+                    [
+                      "الإقامة",
+                      "Accommodation",
+                      "غرفة فردية|Single Room"
+                    ],
+                    [
+                      "العلاج الداخلي بالمستشفيات والطوارئ",
+                      "In-patient hospital care & emergency",
+                      "100%"
+                    ],
+                    [
+                      "العلاج في العيادات الخارجية",
+                      "Out-patient care",
+                      "80%"
+                    ],
+                    [
+                      "الأدوية",
+                      "Pharmacy",
+                      "80%"
+                    ],
+                    [
+                      "الأشعة والتحاليل",
+                      "Radiology & laboratory",
+                      "80%"
+                    ],
+                    [
+                      "الحد الأقصى لخدمات الأسنان",
+                      "Dental services limit",
+                      "1,000"
+                    ],
+                    [
+                      "الحد الأقصى للبصريات (نظارة بالكشف كل عامين)",
+                      "Optical limit (glasses with eye test every two years)",
+                      "1,000"
+                    ],
+                    [
+                      "العلاج الطبيعي",
+                      "Physiotherapy",
+                      "80%"
+                    ],
+                    [
+                      "خدمات الحمل والولادة",
+                      "Maternity services",
+                      "لا يوجد|Not covered"
+                    ],
+                    [
+                      "الحد الأقصى لتغطية الحالات السابقة للتعاقد لكل فرد سنويا",
+                      "Pre-existing conditions limit, per person per year",
+                      "100,000"
+                    ]
+                  ]
+                },
+                {
+                  "h": {
+                    "ar": "شروط عامة",
+                    "en": "General conditions"
+                  },
+                  "facts": [
+                    {
+                      "ar": "البصريات: كشف نظر مرة واحدة سنويا، ونظارة أو عدسات لاصقة كل سنتين، وكشف النظر مغطى من الحد السنوي للبصريات.",
+                      "en": "Optical: one eye test a year, and glasses or contact lenses every two years. The eye test is paid from the annual optical limit."
+                    },
+                    {
+                      "ar": "أدوية الأسنان مغطاة من الحد الأقصى السنوي للفرد بنفس نسبة تحمل أدوية العيادات الخارجية.",
+                      "en": "Dental medication is covered from the annual individual limit at the same rate as out-patient medication."
+                    },
+                    {
+                      "ar": "خدمات الأسنان والبصريات تتم مباشرة بكارت التأمين بعد الحصول على موافقة مسبقة من الشركة.",
+                      "en": "Dental and optical services are settled directly with the insurance card after prior approval."
+                    },
+                    {
+                      "ar": "العلاج الطبيعي: الجلسات التي يقدمها أخصائي علاج طبيعي بتحويل من جراح عظام أو جراح أو أخصائي مخ وأعصاب.",
+                      "en": "Physiotherapy: sessions delivered by a physiotherapist on referral from an orthopaedic surgeon, a surgeon or a neurologist."
+                    }
+                  ]
+                },
+                {
+                  "h": {
+                    "ar": "مواعيد الاشتراك",
+                    "en": "When you can join"
+                  },
+                  "facts": [
+                    {
+                      "ar": "الموظفون الجدد: في أي وقت خلال أول شهرين من تاريخ التعيين",
+                      "en": "New joiners: any time within the first two months of hire"
+                    },
+                    {
+                      "ar": "حديثو الزواج: إضافة الزوج أو الزوجة خلال أول شهر من تاريخ عقد الزواج",
+                      "en": "Newly married: add your spouse within one month of the marriage date"
+                    },
+                    {
+                      "ar": "المواليد الجدد: إضافة المولود خلال أول شهرين من تاريخ الولادة",
+                      "en": "Newborns: add your baby within the first two months from the date of birth"
+                    },
+                    {
+                      "ar": "بعد انتهاء المهلة: الانضمام في موعد التجديد السنوي في ديسمبر فقط",
+                      "en": "After that: joining is only possible at the annual December renewal"
+                    }
+                  ]
+                },
+                {
+                  "cta": {
+                    "ar": "لإضافة فرد من أسرتك للتأمين الطبي اضغط هنا. كل اللي محتاجه هو الرقم القومي للفرد اللي هيتم إضافته.",
+                    "en": "To add a family member to the medical scheme, click here. All you need is the national ID of the person being added."
+                  },
+                  "href": "https://forms.cloud.microsoft/r/YaV8Q91fxg?origin=lprLink",
+                  "btn": {
+                    "ar": "إضافة فرد أسرة",
+                    "en": "Add a family member"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "fam-silver",
+              "tier": "C",
+              "kind": "silver",
+              "t": {
+                "ar": "الكارت الفضي",
+                "en": "Silver card"
+              },
+              "sub": {
+                "ar": "881 جنيه شهريا للفرد",
+                "en": "EGP 881 per person / month"
+              },
+              "c": "#8A9099",
+              "blocks": [
+                {
+                  "p": {
+                    "ar": "مع كل تجديد في منتصف ديسمبر، الشركة بتتيح للموظفين الاشتراك في التأمين الطبي الخاص بالأسرة، ويشمل الزوج أو الزوجة والأبناء فقط. تكلفة التأمين بتتخصم شهريا من الراتب مقابل تغطية طبية متكاملة لأفراد الأسرة المدرجين على وثيقة التأمين.",
+                    "en": "At each renewal in mid-December, employees may enrol their family. Cover is limited to a spouse and children. The cost is deducted monthly from your salary in return for full cover for the family members listed on the policy."
+                  }
+                },
+                {
+                  "h": {
+                    "ar": "جدول مزايا الأسرة 2026 — الكارت الفضي",
+                    "en": "Family benefits 2026 — Silver card"
+                  },
+                  "kv": [
+                    [
+                      "تكلفة إضافة الفرد شهريا",
+                      "Monthly cost per person",
+                      "881 جنيه|EGP 881"
+                    ],
+                    [
+                      "الحد الأقصى للمزايا السنوية لكل فرد",
+                      "Annual benefits limit per person",
+                      "100,000"
+                    ],
+                    [
+                      "النطاق الجغرافي للتغطية",
+                      "Geographic scope of cover",
+                      "مصر|Egypt"
+                    ],
+                    [
+                      "مستوى الشبكة الطبية",
+                      "Medical network level",
+                      "Silver"
+                    ],
+                    [
+                      "الإقامة",
+                      "Accommodation",
+                      "غرفة فردية|Single Room"
+                    ],
+                    [
+                      "العلاج الداخلي بالمستشفيات والطوارئ",
+                      "In-patient hospital care & emergency",
+                      "100%"
+                    ],
+                    [
+                      "العلاج في العيادات الخارجية",
+                      "Out-patient care",
+                      "80%"
+                    ],
+                    [
+                      "الأدوية",
+                      "Pharmacy",
+                      "80%"
+                    ],
+                    [
+                      "الأشعة والتحاليل",
+                      "Radiology & laboratory",
+                      "80%"
+                    ],
+                    [
+                      "الحد الأقصى لخدمات الأسنان",
+                      "Dental services limit",
+                      "1,000"
+                    ],
+                    [
+                      "الحد الأقصى للبصريات (نظارة بالكشف كل عامين)",
+                      "Optical limit (glasses with eye test every two years)",
+                      "1,000"
+                    ],
+                    [
+                      "العلاج الطبيعي",
+                      "Physiotherapy",
+                      "80%"
+                    ],
+                    [
+                      "خدمات الحمل والولادة",
+                      "Maternity services",
+                      "لا يوجد|Not covered"
+                    ],
+                    [
+                      "الحد الأقصى لتغطية الحالات السابقة للتعاقد لكل فرد سنويا",
+                      "Pre-existing conditions limit, per person per year",
+                      "100,000"
+                    ]
+                  ]
+                },
+                {
+                  "h": {
+                    "ar": "شروط عامة",
+                    "en": "General conditions"
+                  },
+                  "facts": [
+                    {
+                      "ar": "البصريات: كشف نظر مرة واحدة سنويا، ونظارة أو عدسات لاصقة كل سنتين، وكشف النظر مغطى من الحد السنوي للبصريات.",
+                      "en": "Optical: one eye test a year, and glasses or contact lenses every two years. The eye test is paid from the annual optical limit."
+                    },
+                    {
+                      "ar": "أدوية الأسنان مغطاة من الحد الأقصى السنوي للفرد بنفس نسبة تحمل أدوية العيادات الخارجية.",
+                      "en": "Dental medication is covered from the annual individual limit at the same rate as out-patient medication."
+                    },
+                    {
+                      "ar": "خدمات الأسنان والبصريات تتم مباشرة بكارت التأمين بعد الحصول على موافقة مسبقة من الشركة.",
+                      "en": "Dental and optical services are settled directly with the insurance card after prior approval."
+                    },
+                    {
+                      "ar": "العلاج الطبيعي: الجلسات التي يقدمها أخصائي علاج طبيعي بتحويل من جراح عظام أو جراح أو أخصائي مخ وأعصاب.",
+                      "en": "Physiotherapy: sessions delivered by a physiotherapist on referral from an orthopaedic surgeon, a surgeon or a neurologist."
+                    }
+                  ]
+                },
+                {
+                  "h": {
+                    "ar": "مواعيد الاشتراك",
+                    "en": "When you can join"
+                  },
+                  "facts": [
+                    {
+                      "ar": "الموظفون الجدد: في أي وقت خلال أول شهرين من تاريخ التعيين",
+                      "en": "New joiners: any time within the first two months of hire"
+                    },
+                    {
+                      "ar": "حديثو الزواج: إضافة الزوج أو الزوجة خلال أول شهر من تاريخ عقد الزواج",
+                      "en": "Newly married: add your spouse within one month of the marriage date"
+                    },
+                    {
+                      "ar": "المواليد الجدد: إضافة المولود خلال أول شهرين من تاريخ الولادة",
+                      "en": "Newborns: add your baby within the first two months from the date of birth"
+                    },
+                    {
+                      "ar": "بعد انتهاء المهلة: الانضمام في موعد التجديد السنوي في ديسمبر فقط",
+                      "en": "After that: joining is only possible at the annual December renewal"
+                    }
+                  ]
+                },
+                {
+                  "cta": {
+                    "ar": "لإضافة فرد من أسرتك للتأمين الطبي اضغط هنا. كل اللي محتاجه هو الرقم القومي للفرد اللي هيتم إضافته.",
+                    "en": "To add a family member to the medical scheme, click here. All you need is the national ID of the person being added."
+                  },
+                  "href": "https://forms.cloud.microsoft/r/YaV8Q91fxg?origin=lprLink",
+                  "btn": {
+                    "ar": "إضافة فرد أسرة",
+                    "en": "Add a family member"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "med-net",
+          "c": "#4C1D95",
+          "ic": "net",
+          "t": {
+            "ar": "شبكة مقدمي الخدمة",
+            "en": "Provider network"
+          },
+          "d": {
+            "ar": "مستشفيات وعيادات وصيدليات ومعامل معتمدة.",
+            "en": "Approved hospitals, clinics, pharmacies and labs."
+          },
+          "n": {
+            "ar": "كل المحافظات",
+            "en": "All governorates"
+          },
+          "blocks": [
+            {
+              "p": {
+                "ar": "شبكة التأمين الطبي بتتضمن جميع مقدمي الخدمة المعتمدين، مصنفين حسب المحافظة والمنطقة والتخصص، وبتديك كل المعلومات عن مقدم الخدمة: الاسم والعنوان وأرقام التواصل.",
+                "en": "The medical network lists every approved provider, classified by governorate, area and specialty, with full details: name, address and contact numbers."
+              }
+            },
+            {
+              "net": 1,
+              "h": {
+                "ar": "ابحث في الشبكة",
+                "en": "Search the network"
+              },
+              "p": {
+                "ar": "فلتر بالمحافظة ونوع مقدم الخدمة، أو اكتب اسم المكان أو العنوان أو التخصص. اضغط على الرقم عشان تتصل على طول.",
+                "en": "Filter by governorate and provider type, or type a name, address or specialty. Tap the number to call."
+              }
+            }
+          ]
+        },
+        {
+          "id": "med-block",
+          "c": "#BE1252",
+          "ic": "ban",
+          "t": {
+            "ar": "الأماكن غير المعتمدة",
+            "en": "Non-approved providers"
+          },
+          "d": {
+            "ar": "قائمة ممنوع التعامل معاها أو تقديم فواتير منها.",
+            "en": "Providers you must not use or claim from."
+          },
+          "n": {
+            "ar": "مهم جدا",
+            "en": "Important"
+          },
+          "blocks": [
+            {
+              "warn": 1,
+              "h": {
+                "ar": "تنبيه مهم",
+                "en": "Important notice"
+              },
+              "p": {
+                "ar": "الأماكن الموجودة في القائمة دي ممنوع التعامل معاها بشكل مباشر أو غير مباشر، وممنوع تماما تقديم فواتير أو طلبات استرداد صادرة منها. أي طلب استرداد من الأماكن المذكورة سيتم رفضه.",
+                "en": "You must not deal with the providers on this list, directly or indirectly, and invoices or reimbursement requests issued by them are not accepted. Any such claim will be rejected."
+              }
+            },
+            {
+              "h": {
+                "ar": "القائمة",
+                "en": "The list"
+              },
+              "list": "nt"
+            }
+          ]
+        },
+        {
+          "id": "med-app",
+          "c": "#5B21B6",
+          "ic": "phone",
+          "t": {
+            "ar": "تطبيق MetLife",
+            "en": "MetLife app"
+          },
+          "d": {
+            "ar": "الكارت الإلكتروني، طلبات الاسترداد، وحل مشاكل الدخول.",
+            "en": "E-card, reimbursement requests and login help."
+          },
+          "n": {
+            "ar": "E-Services",
+            "en": "E-Services"
+          },
+          "blocks": [
+            {
+              "p": {
+                "ar": "كل معاملاتك الطبية بتتم من خلال تطبيق MetLife OneShield App: عرض الكارت الطبي الإلكتروني، الاطلاع على جدول المزايا، وتقديم طلبات الاسترداد الطبي.",
+                "en": "All your medical transactions run through the MetLife OneShield app: view your e-card, check your table of benefits and submit reimbursement claims."
+              },
+              "facts": [
+                {
+                  "ar": "اسم المستخدم هو بريد العمل الخاص بك",
+                  "en": "Your username is your work email"
+                },
+                {
+                  "ar": "أول ما تدخل، خُد صورة للكارت واحتفظ بيها لاستخدامها وقت الحاجة",
+                  "en": "On first login, screenshot your card and keep it handy"
+                },
+                {
+                  "ar": "لو دخلت بيانات خاطئة أكتر من مرة، الحساب بيتقفل مؤقتا",
+                  "en": "Repeated wrong logins temporarily lock the account"
+                }
+              ],
+              "links": [
+                {
+                  "t": {
+                    "ar": "تحميل للأندرويد",
+                    "en": "Download for Android"
+                  },
+                  "u": "https://play.google.com/store/apps/details?id=com.metlife.egypt.business.oneshield&pcampaignid=web_share",
+                  "ghost": 0
+                },
+                {
+                  "t": {
+                    "ar": "تحميل للآيفون",
+                    "en": "Download for iPhone"
+                  },
+                  "u": "https://apps.apple.com/eg/app/metlife-oneshield/id6819768797",
+                  "ghost": 1
+                }
+              ]
+            },
+            {
+              "h": {
+                "ar": "إعادة تفعيل الحساب عبر الخط الساخن 19097",
+                "en": "Reactivating your account on 19097"
+              },
+              "p": {
+                "ar": "اتصل بالخط الساخن، وبعد ما تسمع الرسالة الصوتية اضغط بالترتيب:",
+                "en": "Call the hotline and, after the voice message, press in order:"
+              },
+              "steps": [
+                {
+                  "ar": "اضغط 1",
+                  "en": "Press 1"
+                },
+                {
+                  "ar": "ثم 0",
+                  "en": "Then 0"
+                },
+                {
+                  "ar": "ثم 4",
+                  "en": "Then 4"
+                },
+                {
+                  "ar": "ثم 2 وهيتم تحويلك لموظف خدمة العملاء لإعادة التفعيل أو تغيير كلمة المرور",
+                  "en": "Then 2 to reach an agent for reactivation or a password change"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "med-screen",
+          "c": "#8E137C",
+          "ic": "shield",
+          "t": {
+            "ar": "حملات الكشف الصحي",
+            "en": "Health campaigns"
+          },
+          "d": {
+            "ar": "كشف دوري وسنوي وبرامج تغذية، مجانا.",
+            "en": "Free periodic screening and nutrition programmes."
+          },
+          "n": {
+            "ar": "مجانية",
+            "en": "Free"
+          },
+          "blocks": [
+            {
+              "p": {
+                "ar": "إيمانا من بي تك بأهمية الصحة الوقائية، الشركة بتنظم بالشراكة مع شركة التأمين الصحي حملات توعية وكشف دورية وسنوية لموظفيها في مختلف المواقع.",
+                "en": "Because prevention matters, B.Tech runs awareness and screening campaigns with its insurer across all locations."
+              },
+              "chips": [
+                {
+                  "ar": "الكشف المبكر عن سرطان الثدي",
+                  "en": "Breast cancer screening"
+                },
+                {
+                  "ar": "سرطان البروستاتا",
+                  "en": "Prostate cancer"
+                },
+                {
+                  "ar": "تحاليل الدم الشاملة",
+                  "en": "Full blood panel"
+                },
+                {
+                  "ar": "فحوصات القلب",
+                  "en": "Cardiac checks"
+                }
+              ],
+              "facts": [
+                {
+                  "ar": "بتتعقد في المقر الرئيسي بـ Taj City، وفي مستودعي طناش والعاشر من رمضان، بالإضافة للفروع والمناطق البيعية",
+                  "en": "Held at Taj City HQ, the Tanash and 10th of Ramadan warehouses, plus branches and sales areas"
+                },
+                {
+                  "ar": "المواعيد بتتعلن عبر قنوات التواصل الداخلي، والمشاركة مجانية بالتنسيق مع فريق الموارد البشرية",
+                  "en": "Dates are announced on internal channels. Participation is free, coordinated with HR"
+                }
+              ],
+              "img": "screening"
+            },
+            {
+              "h": {
+                "ar": "حملات التغذية السليمة",
+                "en": "Healthy nutrition campaigns"
+              },
+              "p": {
+                "ar": "بالشراكة مع LIMITLESS، بي تك بتنظم حملات للتغذية السليمة تساعدك تبني عادات غذائية أفضل وتحافظ على صحتك على المدى الطويل. المواعيد بتتعلن عبر قنوات التواصل الداخلي.",
+                "en": "In partnership with LIMITLESS, B.Tech runs healthy-nutrition campaigns to help you build better eating habits and protect your long-term health. Dates are announced on internal channels."
+              }
+            }
+          ]
+        }
+      ],
+      "blocks": []
+    },
+    {
+      "id": "building",
+      "c": "#3F1B9E",
+      "c2": "#6D28D9",
+      "cat": "growth",
+      "ic": "building",
+      "t": {
+        "ar": "خدمات المبنى",
+        "en": "Office Services"
+      },
+      "intro": {
+        "ar": "مقر بي تك الرئيسي في Taj City مجهز بمجموعة خدمات هدفها راحتك وتسهيل يومك.",
+        "en": "B.Tech's head office at Taj City is equipped with services designed to make your day easier."
+      },
+      "blocks": [
+        {
+          "h": {
+            "ar": "الموقع والوصول",
+            "en": "Location & getting there"
+          },
+          "p": {
+            "ar": "على بعد دقائق من مبنى تاج سيتي توجد محطة جاردنيا (الأتوبيس الترددي) وكوبري المشاة، وهو الوسيلة الأأمن لعبور الطريق.",
+            "en": "A few minutes from the Taj City building you'll find Gardenia station (shuttle bus) and the pedestrian bridge, the safest way to cross the road."
+          },
+          "links": [
+            {
+              "t": {
+                "ar": "موقع المبنى على الخريطة",
+                "en": "Office on Google Maps"
+              },
+              "u": "https://maps.app.goo.gl/wqWBNGw3mRLFEHVQ9"
+            },
+            {
+              "t": {
+                "ar": "المحطة وكوبري المشاة",
+                "en": "Station & footbridge"
+              },
+              "u": "https://maps.app.goo.gl/QEU39e1bcEvcjcma9",
+              "ghost": 1
+            }
+          ]
+        },
+        {
+          "h": {
+            "ar": "مناطق الراحة",
+            "en": "Break areas"
+          },
+          "p": {
+            "ar": "في منتصف كل دور فيه منطقة راحة مخصصة للعاملين، مجهزة بماكينات القهوة والمشروبات الساخنة والباردة، وثلاجات، وكل مستلزمات فترة الاستراحة، مع مساحة مريحة لتناول الطعام. المشروبات مقدمة من الشركة، والمنطقة بتستضيف عدد من الفعاليات على مدار العام.",
+            "en": "Every floor has a dedicated break area in its centre, fitted with coffee and hot/cold drink machines, refrigerators and everything you need on a break, plus a comfortable space to eat. Drinks are on the company, and the area hosts events through the year."
+          },
+          "img": "building_break"
+        },
+        {
+          "h": {
+            "ar": "منطقة التدخين",
+            "en": "Smoking area"
+          },
+          "p": {
+            "ar": "منطقة تدخين مفتوحة متاحة في الدور الأرضي.",
+            "en": "An open-air smoking area is available on the ground floor."
+          }
+        },
+        {
+          "h": {
+            "ar": "MyFacilities",
+            "en": "MyFacilities"
+          },
+          "p": {
+            "ar": "المنصة الجديدة لكل طلبات الشؤون الإدارية في المبنى: خدمات الشحن والبريد، التنقلات الداخلية، خدمات المبنى والصيانة، والاستقبال. تقدر تقدم طلبك وتتابعه من مكان واحد وباستجابة أسرع.",
+            "en": "The platform for every admin request in the building: shipping and mail, internal transport, building and maintenance services, and reception. Submit and track your request in one place."
+          },
+          "links": [
+            {
+              "t": {
+                "ar": "دليل الاستخدام",
+                "en": "User guide"
+              },
+              "u": "https://drive.google.com/drive/folders/1_8902gn43AwskmThxY5SDEslelxTXg5Z?usp=drive_link"
+            }
+          ]
+        },
+        {
+          "h": {
+            "ar": "ماكينات الصراف الآلي",
+            "en": "ATMs"
+          },
+          "p": {
+            "ar": "في الدور الأرضي ماكينات صراف آلي تابعة لثلاثة بنوك: البنك الأهلي المصري، بنك الإمارات دبي الوطني، وبنك مصر، عشان تنجز معاملاتك البنكية من غير ما تغادر المبنى.",
+            "en": "Three banks have ATMs on the ground floor: NBE, Emirates NBD and Banque Misr, so you can bank without leaving the building."
+          },
+          "img": "building_atm"
+        },
+        {
+          "h": {
+            "ar": "Breadfast",
+            "en": "Breadfast"
+          },
+          "p": {
+            "ar": "فرع Breadfast مخصص لموظفي بي تك في الدور الأول لبداية يوم عمل مميزة، وبتخفيض دائم موضح في بند التخفيضات.",
+            "en": "A Breadfast branch for B.Tech employees on the first floor, with a standing discount listed under Discounts."
+          }
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "c": "#4C1D95",
+      "c2": "#7E22CE",
+      "cat": "growth",
+      "ic": "bus",
+      "t": {
+        "ar": "وسائل النقل",
+        "en": "Transport"
+      },
+      "intro": {
+        "ar": "شبكة باصات بتغطي القاهرة والجيزة وعدد من المحافظات.",
+        "en": "A bus network covering Cairo, Giza and several governorates."
+      },
+      "blocks": [
+        {
+          "h": {
+            "ar": "باصات الشركة",
+            "en": "Company buses"
+          },
+          "p": {
+            "ar": "لضمان راحة الموظفين وتيسير تنقلهم، بي تك بتوفر شبكة من الباصات بتغطي محافظتي القاهرة والجيزة وعدد من المناطق خارجهما، بالإضافة لخطوط مخصصة لمخازن طناش والإسكندرية.",
+            "en": "To make commuting easier, B.Tech runs a bus network covering Cairo and Giza and several areas beyond, plus dedicated lines to the Tanash and Alexandria warehouses."
+          },
+          "facts": [
+            {
+              "ar": "الشركة بتتحمل 35% من تكلفة الاشتراك الشهري",
+              "en": "The company covers 35% of the monthly subscription"
+            },
+            {
+              "ar": "الموظف بيتحمل 65% وبتتخصم مقدما من الراتب الشهري",
+              "en": "The employee covers 65%, deducted in advance from the monthly salary"
+            },
+            {
+              "ar": "للاشتراك في الخدمة تواصل مع فريق People Operations",
+              "en": "To enrol, contact the People Operations team"
+            }
+          ],
+          "img": "transport"
+        },
+        {
+          "h": {
+            "ar": "خطوط السير",
+            "en": "Bus routes"
+          },
+          "p": {
+            "ar": "دوّر باسم المنطقة أو الخط عشان تلاقي أقرب خط ليك.",
+            "en": "Search by area or line name to find the closest route."
+          },
+          "list": "routes"
+        },
+        {
+          "h": {
+            "ar": "الوصول لمقر تاج سيتي",
+            "en": "Reaching Taj City"
+          },
+          "p": {
+            "ar": "على بعد دقائق من المبنى توجد محطة جاردنيا (الأتوبيس الترددي) وكوبري المشاة لعبور الطريق بشكل آمن.",
+            "en": "Gardenia station (shuttle bus) and the pedestrian bridge are minutes from the building."
+          },
+          "links": [
+            {
+              "t": {
+                "ar": "موقع المحطة والكوبري",
+                "en": "Station & bridge on Maps"
+              },
+              "u": "https://maps.app.goo.gl/QEU39e1bcEvcjcma9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "profit",
+      "c": "#7A1296",
+      "c2": "#C2187E",
+      "cat": "rewards",
+      "ic": "coins",
+      "t": {
+        "ar": "الأرباح والحوافز",
+        "en": "Profit & Bonus"
+      },
+      "intro": {
+        "ar": "أرباح موسمية وحوافز ربع سنوية مرتبطة بنتائج الشركة وأدائك.",
+        "en": "Seasonal profit share and quarterly bonuses tied to company results and your performance."
+      },
+      "blocks": [
+        {
+          "h": {
+            "ar": "الأرباح (Profit)",
+            "en": "Profit"
+          },
+          "p": {
+            "ar": "راتب شهر واحد صافي، بعد مرور سنة من تاريخ التعيين، يُصرف على أربع مناسبات موسمية خلال السنة.",
+            "en": "One month of net salary, after one year of service, disbursed across four seasonal occasions during the year."
+          },
+          "chips": [
+            {
+              "ar": "عيد الفطر",
+              "en": "Eid al-Fitr"
+            },
+            {
+              "ar": "عيد الأضحى",
+              "en": "Eid al-Adha"
+            },
+            {
+              "ar": "رمضان",
+              "en": "Ramadan"
+            },
+            {
+              "ar": "المولد النبوي",
+              "en": "Prophet's Birthday"
+            }
+          ]
+        },
+        {
+          "h": {
+            "ar": "الحوافز (Bonus)",
+            "en": "Bonus"
+          },
+          "p": {
+            "ar": "يُصرف بشكل ربع سنوي بناءً على نتائج مبيعات الشركة والربحية وتقييم الأداء الفردي، وطبقا لسياسة الشركة. والقيمة بتختلف حسب إذا كان الموظف عنده تنشيط ولا لأ.",
+            "en": "Disbursed quarterly based on the company's sales results, profitability and individual performance appraisal, according to company policy. The amount depends on whether you are on an incentive scheme."
+          },
+          "facts": [
+            {
+              "ar": "الصرف ربع سنوي",
+              "en": "Paid quarterly"
+            },
+            {
+              "ar": "مرتبط بنتائج مبيعات الشركة وربحيتها",
+              "en": "Linked to company sales results and profitability"
+            },
+            {
+              "ar": "مرتبط بتقييم الأداء الفردي",
+              "en": "Linked to your individual performance appraisal"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gifts",
+      "c": "#C7157B",
+      "c2": "#8B1385",
+      "cat": "rewards",
+      "ic": "gift",
+      "t": {
+        "ar": "الهدايا الموسمية",
+        "en": "Seasonal Gifts"
+      },
+      "intro": {
+        "ar": "في عائلة بي تك بنعيش أحلى أوقات السنة مع بعض، وبنشاركها بهدايا وكوبونات تخفيض في المواسم.",
+        "en": "At B.Tech we share the best moments of the year together, with seasonal gifts and discount coupons."
+      },
+      "blocks": [
+        {
+          "h": {
+            "ar": "الهدايا اللي بتوصلك خلال السنة",
+            "en": "What arrives through the year"
+          },
+          "p": {
+            "ar": "الهدايا بتتوزع في مواعيدها كل موسم على جميع العاملين.",
+            "en": "Gifts are distributed to all employees in season."
+          },
+          "chips": [
+            {
+              "ar": "صندوق رمضان",
+              "en": "Ramadan box"
+            },
+            {
+              "ar": "علبة كحك العيد",
+              "en": "Eid kahk box"
+            },
+            {
+              "ar": "علبة المولد النبوي",
+              "en": "Prophet's Birthday box"
+            }
+          ],
+          "img": "gifts"
+        },
+        {
+          "h": {
+            "ar": "كوبونات الخصم",
+            "en": "Discount coupons"
+          },
+          "p": {
+            "ar": "بالإضافة للهدايا، بتتاح كوبونات تخفيض في المواسم، ومواعيد التوزيع والتفاصيل بتتعلن عبر قنوات التواصل الداخلي بالشركة.",
+            "en": "Alongside the gifts, seasonal discount coupons are offered. Distribution dates and details are announced on the company's internal channels."
+          }
+        }
+      ]
+    },
+    {
+      "id": "academy",
+      "c": "#5B21B6",
+      "c2": "#9D178B",
+      "cat": "growth",
+      "ic": "cap",
+      "t": {
+        "ar": "التعليم والتطوير",
+        "en": "Learning & Development"
+      },
+      "intro": {
+        "ar": "اشتراك Udemy Business بالتنسيق مع فريق People and Capability، بالإضافة للمنح الدراسية وخطط التدريب ومكتبة The Mind Hub.",
+        "en": "Udemy Business access in coordination with the People and Capability team, plus scholarships, training plans and The Mind Hub library."
+      },
+      "blocks": [
+        {
+          "h": {
+            "ar": "منصة يوديمي بيزنيس (Udemy Business)",
+            "en": "Udemy Business Platform"
+          },
+          "p": {
+            "ar": "لكل موظف إمكانية الحصول على اشتراك على منصة يوديمي بيزنيس (Udemy Business) لتطوير مهاراته التقنية والمهنية والشخصية، وذلك بالتنسيق المباشر مع فريق People and Capability.",
+            "en": "Every employee has the opportunity to access a Udemy Business subscription to grow technical, business and personal skills, coordinated directly with the People and Capability team."
+          },
+          "chips": [
+            {
+              "ar": "متاح لجميع الموظفين",
+              "en": "Available to all employees"
+            },
+            {
+              "ar": "Udemy Business",
+              "en": "Udemy Business"
+            },
+            {
+              "ar": "بالتنسيق مع People and Capability",
+              "en": "Coordinated with People and Capability"
+            }
+          ]
+        }
+      ],
+      "children": [
+        {
+          "id": "acad-udemy",
+          "c": "#DE1682",
+          "ic": "play",
+          "t": {
+            "ar": "يوديمي بيزنيس (Udemy Business)",
+            "en": "Udemy Business"
+          },
+          "d": {
+            "ar": "إمكانية اشتراك لكل موظف على منصة Udemy Business بالتنسيق مع فريق People and Capability.",
+            "en": "Udemy Business subscription access for every employee in coordination with the People and Capability team."
+          },
+          "n": {
+            "ar": "تعلم أونلاين معتمد",
+            "en": "Online learning platform"
+          },
+          "blocks": [
+            {
+              "h": {
+                "ar": "اشتراك منصة يوديمي بيزنيس",
+                "en": "Udemy Business Subscription"
+              },
+              "p": {
+                "ar": "ضمن برامج التعليم والتطوير، يتاح لكل موظف إمكانية الاشتراك على منصة يوديمي بيزنيس (Udemy Business) والاستفادة من مكتبة ضخمة من الدورات التدريبية المتخصصة في التكنولوجيا، والبيانات، والإدارة، والقيادة، والمهارات الشخصية، وذلك بالتنسيق مع فريق People and Capability.",
+                "en": "As part of Learning & Development, every employee has the opportunity to subscribe to Udemy Business and explore thousands of top-rated courses across technology, data, management, leadership and personal skills—in coordination with the People and Capability team."
+              },
+              "facts": [
+                {
+                  "ar": "إمكانية الاشتراك متاحة لكل موظف حسب احتياجاته ومساره التطويري",
+                  "en": "Subscription access is available to every employee aligned with their growth path"
+                },
+                {
+                  "ar": "يتم طلب وتفعيل الاشتراك بالتنسيق المباشر مع فريق People and Capability",
+                  "en": "Requests and license activation are coordinated directly with the People and Capability team"
+                },
+                {
+                  "ar": "آلاف الدورات التدريبية المحدّثة باستمرار مع شهادات إتمام",
+                  "en": "Thousands of continuously updated courses with certificates of completion"
+                },
+                {
+                  "ar": "تعلم مرن في أي وقت ومن أي مكان عبر الكمبيوتر أو تطبيق الموبايل",
+                  "en": "Flexible self-paced learning anytime, anywhere via desktop or mobile app"
+                }
+              ],
+              "chips": [
+                {
+                  "ar": "التكنولوجيا والبرمجة",
+                  "en": "Tech & Engineering"
+                },
+                {
+                  "ar": "البيانات والذكاء الاصطناعي",
+                  "en": "Data & AI"
+                },
+                {
+                  "ar": "القيادة والإدارة",
+                  "en": "Leadership & Management"
+                },
+                {
+                  "ar": "المهارات الشخصية",
+                  "en": "Soft Skills"
+                }
+              ]
+            },
+            {
+              "h": {
+                "ar": "طريقة طلب وتفعيل الاشتراك",
+                "en": "How to request access"
+              },
+              "steps": [
+                {
+                  "ar": "حدد الدورات أو المهارات التي ترغب في تعلمها وتطويرها",
+                  "en": "Identify the courses or skills you want to focus on"
+                },
+                {
+                  "ar": "تواصل مع فريق People and Capability للتنسيق وطلب اشتراكك على Udemy Business",
+                  "en": "Reach out to the People and Capability team to coordinate your Udemy Business subscription"
+                },
+                {
+                  "ar": "بعد التفعيل، سجل الدخول وابدأ التعلم بالسرعة التي تناسبك",
+                  "en": "Once activated, log in and start learning at your own pace"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "acad-grants",
+          "c": "#2D017F",
+          "ic": "cap",
+          "t": {
+            "ar": "المنح الدراسية",
+            "en": "Scholarships"
+          },
+          "d": {
+            "ar": "تعليم مدمج وماجستير ودكتوراه مهنية بدعم من الشركة.",
+            "en": "Blended learning, professional Master's and Doctorate with company support."
+          },
+          "n": {
+            "ar": "3 أنواع منح",
+            "en": "3 scholarship types"
+          },
+          "blocks": [
+            {
+              "p": {
+                "ar": "بي تك أكاديمي بتدعم تعليم العاملين من خلال منح دراسية بتغطي جزء من تكلفة الدراسة، وبتشمل التعليم المدمج والماجستير المهني والدكتوراه المهنية. التقديم من خلال نموذج طلب منحة دراسية وبموافقة المدير المباشر وإدارة بي تك أكاديمي.",
+                "en": "B.Tech Academy supports employees' education with scholarships covering part of the study cost, across blended learning, a professional Master's and a professional Doctorate. You apply through the scholarship request form, with your line manager's and the Academy's approval."
+              },
+              "img": "academy"
+            },
+            {
+              "h": {
+                "ar": "منحة التعليم المدمج (التعليم المفتوح)",
+                "en": "Blended learning scholarship"
+              },
+              "p": {
+                "ar": "لحملة المؤهلات المتوسطة وما قبل الجامعي الراغبين في استكمال مرحلة التعليم الجامعي.",
+                "en": "For holders of intermediate and pre-university qualifications who want to complete a university degree."
+              },
+              "facts": [
+                {
+                  "ar": "الشركة بتتحمل 4,000 جنيه سنويا بحد أقصى، لمدة 4 سنوات",
+                  "en": "The company covers up to EGP 4,000 a year, for 4 years"
+                },
+                {
+                  "ar": "يشترط مرور سنة ميلادية كاملة على الأقل من تاريخ التعيين",
+                  "en": "You must have completed at least one full year since your hire date"
+                },
+                {
+                  "ar": "الدراسة بالجامعات المصرية الحكومية وكليات التعليم المدمج أو المعادلة من المجلس الأعلى للجامعات",
+                  "en": "Study must be at Egyptian public universities or blended-learning faculties recognised by the Supreme Council of Universities"
+                },
+                {
+                  "ar": "حصول الموظف على تقييم «يحقق التوقعات» على الأقل في آخر تقييم أداء",
+                  "en": "You must have scored at least \"Meets expectations\" in your last appraisal"
+                },
+                {
+                  "ar": "ألا تتعارض مواعيد الدراسة مع مواعيد العمل الرسمية",
+                  "en": "Study times must not clash with official working hours"
+                }
+              ]
+            },
+            {
+              "h": {
+                "ar": "منحة الماجستير المهني (MBA)",
+                "en": "Professional Master's (MBA)"
+              },
+              "p": {
+                "ar": "بروتوكول تعاون مع أهم الجهات الدراسية في مصر، بيتيح نسبة تخفيض على إجمالي تكلفة الدراسة بالإضافة لدعم مالي من الشركة.",
+                "en": "A protocol with leading institutions in Egypt giving a discount on the total study cost, plus financial support from the company."
+              },
+              "tbl": {
+                "head": [
+                  {
+                    "ar": "الدرجة الوظيفية",
+                    "en": "Job grade"
+                  },
+                  {
+                    "ar": "مبلغ الدعم بحد أقصى",
+                    "en": "Maximum support"
+                  }
+                ],
+                "rows": [
+                  [
+                    {
+                      "ar": "أقل من مدير إدارة",
+                      "en": "Below department manager"
+                    },
+                    {
+                      "ar": "4,000 لكل فصل دراسي من الأربعة",
+                      "en": "4,000 per term, of four terms"
+                    }
+                  ],
+                  [
+                    {
+                      "ar": "من مدير إدارة فأعلى",
+                      "en": "Department manager and above"
+                    },
+                    {
+                      "ar": "7,000 لكل فصل دراسي من الأربعة",
+                      "en": "7,000 per term, of four terms"
+                    }
+                  ]
+                ]
+              },
+              "facts": [
+                {
+                  "ar": "الدعم المالي لمن مر على تعيينهم عام فأكثر، ولجميع مديري الإدارات ورؤساء القطاعات",
+                  "en": "Financial support is for those with a year or more of service, and for all department and sector heads"
+                },
+                {
+                  "ar": "نسبة التخفيض متاحة لجميع المستفيدين بشرط اجتياز الموظف لفترة الاختبار",
+                  "en": "The discount is open to all beneficiaries, provided you have passed probation"
+                },
+                {
+                  "ar": "عدد المقاعد محدود، والدعم بيتقدم بأثر رجعي للدارسين الفعليين وفقا للموازنة",
+                  "en": "Seats are limited, and support is given retroactively to active students within budget"
+                }
+              ]
+            },
+            {
+              "h": {
+                "ar": "منحة الدكتوراه المهنية (DBA)",
+                "en": "Professional Doctorate (DBA)"
+              },
+              "tbl": {
+                "head": [
+                  {
+                    "ar": "الدرجة الوظيفية",
+                    "en": "Job grade"
+                  },
+                  {
+                    "ar": "مبلغ الدعم بحد أقصى",
+                    "en": "Maximum support"
+                  }
+                ],
+                "rows": [
+                  [
+                    {
+                      "ar": "أقل من مدير إدارة",
+                      "en": "Below department manager"
+                    },
+                    {
+                      "ar": "نفس دعم الماجستير كاستثناء وفقا لموقف الموازنة، ويصرف مرتين",
+                      "en": "Same as the Master's, as an exception subject to budget, paid twice"
+                    }
+                  ],
+                  [
+                    {
+                      "ar": "مدير إدارة فأعلى",
+                      "en": "Department manager and above"
+                    },
+                    {
+                      "ar": "20,000 لكل فصل دراسي من الاثنين",
+                      "en": "20,000 per term, of two terms"
+                    }
+                  ]
+                ]
+              },
+              "facts": [
+                {
+                  "ar": "المستفيدون هم رؤساء القطاعات ومديرو الإدارات",
+                  "en": "Beneficiaries are sector heads and department managers"
+                },
+                {
+                  "ar": "الدعم المالي لمن مر على تعيينهم عام فأكثر",
+                  "en": "Financial support for those with a year or more of service"
+                }
+              ]
+            },
+            {
+              "h": {
+                "ar": "نسب التخفيض لدى الجهات المتعاقدة — الماجستير",
+                "en": "Partner discount rates — MBA"
+              },
+              "tbl": {
+                "head": [
+                  {
+                    "ar": "الجهة الدراسية",
+                    "en": "Institution"
+                  },
+                  {
+                    "ar": "نسبة التخفيض",
+                    "en": "Discount"
+                  },
+                  {
+                    "ar": "التكلفة قبل التخفيض",
+                    "en": "Cost before discount"
+                  },
+                  {
+                    "ar": "الاعتماد",
+                    "en": "Accreditation"
+                  }
+                ],
+                "rows": [
+                  [
+                    {
+                      "ar": "الأكاديمية العربية للعلوم الإدارية والمالية",
+                      "en": "Arab Academy for Management & Finance"
+                    },
+                    "30%",
+                    "103,350 EGP",
+                    {
+                      "ar": "المجلس الأعلى للجامعات",
+                      "en": "Supreme Council of Universities"
+                    }
+                  ],
+                  [
+                    "ESLSCA",
+                    "20%",
+                    "1,280 EUR + 144,000 EGP",
+                    {
+                      "ar": "وزارة التعليم الفرنسية + المجلس الأعلى للجامعات",
+                      "en": "French Ministry of Education + SCU"
+                    }
+                  ],
+                  [
+                    {
+                      "ar": "الأكاديمية العربية للعلوم والتكنولوجيا والنقل البحري",
+                      "en": "AASTMT"
+                    },
+                    {
+                      "ar": "25% لعدد 5 · 40% لعدد 20",
+                      "en": "25% for 5 · 40% for 20"
+                    },
+                    "165,000 EGP",
+                    {
+                      "ar": "المجلس الأعلى للجامعات",
+                      "en": "Supreme Council of Universities"
+                    }
+                  ]
+                ]
+              },
+              "p": {
+                "ar": "الدراسة في الجهات الثلاثة بنظام Hybrid: حضور في الحرم الجامعي وأونلاين.",
+                "en": "All three run a hybrid format: on-campus and online."
+              }
+            },
+            {
+              "h": {
+                "ar": "نسب التخفيض لدى الجهات المتعاقدة — الدكتوراه",
+                "en": "Partner discount rates — DBA"
+              },
+              "tbl": {
+                "head": [
+                  {
+                    "ar": "الجهة الدراسية",
+                    "en": "Institution"
+                  },
+                  {
+                    "ar": "نسبة التخفيض",
+                    "en": "Discount"
+                  },
+                  {
+                    "ar": "التكلفة قبل التخفيض",
+                    "en": "Cost before discount"
+                  },
+                  {
+                    "ar": "الاعتماد",
+                    "en": "Accreditation"
+                  }
+                ],
+                "rows": [
+                  [
+                    {
+                      "ar": "الأكاديمية العربية للعلوم الإدارية والمالية",
+                      "en": "Arab Academy for Management & Finance"
+                    },
+                    "25%",
+                    "247,900 EGP",
+                    {
+                      "ar": "المجلس الأعلى للجامعات",
+                      "en": "Supreme Council of Universities"
+                    }
+                  ],
+                  [
+                    "ESLSCA",
+                    {
+                      "ar": "من 10% إلى 25% حسب الـ GPA",
+                      "en": "10% to 25% based on GPA"
+                    },
+                    {
+                      "ar": "16,500 يورو (60 ساعة معتمدة) منها 4,125 يورو تُسدد باليورو و12,375 يورو بالجنيه بسعر 40",
+                      "en": "EUR 16,500 (60 credit hours): EUR 4,125 in euros, EUR 12,375 in EGP at a rate of 40"
+                    },
+                    {
+                      "ar": "وزارة التعليم الفرنسية + المجلس الأعلى للجامعات",
+                      "en": "French Ministry of Education + SCU"
+                    }
+                  ],
+                  [
+                    {
+                      "ar": "الأكاديمية العربية للعلوم والتكنولوجيا والنقل البحري",
+                      "en": "AASTMT"
+                    },
+                    "25%",
+                    "470,000 EGP",
+                    {
+                      "ar": "المجلس الأعلى للجامعات",
+                      "en": "Supreme Council of Universities"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "h": {
+                "ar": "أولوية الحصول على المقاعد",
+                "en": "Priority for seats"
+              },
+              "facts": [
+                {
+                  "ar": "توزيع المقاعد على القطاعات حسب نسبة عدد الموظفين في كل قطاع",
+                  "en": "Seats are distributed across sectors by headcount share"
+                },
+                {
+                  "ar": "الأولوية للدارسين الفعليين في الجهات المذكورة",
+                  "en": "Priority to employees already studying at the listed institutions"
+                },
+                {
+                  "ar": "تحقيق مستوى أداء «3» على الأقل",
+                  "en": "A performance level of at least 3"
+                },
+                {
+                  "ar": "تحقيق نسبة 70% على الأقل في تدريبات بي تك أكاديمي",
+                  "en": "At least 70% completion in B.Tech Academy training"
+                },
+                {
+                  "ar": "المستوى الوظيفي: الأولوية للدرجة الأعلى ثم التي تليها",
+                  "en": "Job level: higher grades first"
+                },
+                {
+                  "ar": "عدد سنوات الخدمة داخل الشركة بحد أدنى سنة",
+                  "en": "At least one year of service"
+                },
+                {
+                  "ar": "في حالة تجاوز عدد المقاعد المتاحة، يمكن للموظف الاستفادة من نسبة تخفيض الشركة فقط",
+                  "en": "If seats run out, you can still use the company discount rate only"
+                }
+              ]
+            },
+            {
+              "h": {
+                "ar": "إقرار رد المنحة",
+                "en": "Scholarship repayment undertaking"
+              },
+              "p": {
+                "ar": "الموظف بيوقّع إقرار برد المنحة، ومدة البقاء في الشركة مرتبطة بالمبلغ اللي اتصرف له. لو ترك العمل قبل انقضاء المدة، بيرد قيمة المنحة مخصوم منها عدد الأشهر اللي قضاها فعليا، وبيتم ذلك قبل إخلاء الطرف.",
+                "en": "You sign a repayment undertaking. The commitment period depends on the amount received. If you leave before it ends, you repay the scholarship minus the months already served, settled before clearance."
+              },
+              "tbl": {
+                "head": [
+                  {
+                    "ar": "المبلغ",
+                    "en": "Amount"
+                  },
+                  {
+                    "ar": "المدة المطلوبة للبقاء بالشركة",
+                    "en": "Required service period"
+                  }
+                ],
+                "rows": [
+                  [
+                    {
+                      "ar": "أقل من 20,000",
+                      "en": "Under 20,000"
+                    },
+                    {
+                      "ar": "عام واحد",
+                      "en": "One year"
+                    }
+                  ],
+                  [
+                    {
+                      "ar": "من 20,001 حتى 30,000",
+                      "en": "20,001 to 30,000"
+                    },
+                    {
+                      "ar": "عامان",
+                      "en": "Two years"
+                    }
+                  ],
+                  [
+                    {
+                      "ar": "من 30,001 حتى 40,000",
+                      "en": "30,001 to 40,000"
+                    },
+                    {
+                      "ar": "ثلاثة أعوام",
+                      "en": "Three years"
+                    }
+                  ],
+                  [
+                    {
+                      "ar": "من 40,001 حتى 50,000",
+                      "en": "40,001 to 50,000"
+                    },
+                    {
+                      "ar": "أربعة أعوام",
+                      "en": "Four years"
+                    }
+                  ],
+                  [
+                    {
+                      "ar": "50,001 فأكثر",
+                      "en": "50,001 and above"
+                    },
+                    {
+                      "ar": "خمسة أعوام",
+                      "en": "Five years"
+                    }
+                  ]
+                ]
+              }
+            },
+            {
+              "h": {
+                "ar": "إجراءات وتسهيلات",
+                "en": "Process and support"
+              },
+              "facts": [
+                {
+                  "ar": "التقديم بنموذج طلب منحة دراسية PP-IR-01/FR-01 موقّع من المدير المباشر ورئيس القطاع",
+                  "en": "Apply with form PP-IR-01/FR-01, signed by your line manager and sector head"
+                },
+                {
+                  "ar": "توقيع إقرار رد المنحة PP-IR-01/FR-02 قبل الصرف",
+                  "en": "Sign the repayment undertaking PP-IR-01/FR-02 before disbursement"
+                },
+                {
+                  "ar": "أجازة مدفوعة الأجر بحد أقصى 5 أيام لكل فصل دراسي لحضور الاختبارات، بإفادة من الجهة التعليمية",
+                  "en": "Up to 5 paid days per term for exams, with proof from the institution"
+                },
+                {
+                  "ar": "دعم الأكاديمي: جلسات توجيه مع متخصصين وتوفير كتب داعمة من مكتبة بي تك",
+                  "en": "Academy support: guidance sessions with specialists and supporting books from the B.Tech library"
+                },
+                {
+                  "ar": "في حالة الرسوب أو عدم تحقيق درجة التعلم المطلوبة، لا يُصرف الدعم للفصل التالي ويُخصم الدعم السابق",
+                  "en": "If you fail or miss the required learning score, support for the next term stops and the previous support is deducted"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "acad-plans",
+          "c": "#5B21B6",
+          "ic": "plan",
+          "t": {
+            "ar": "خطط التدريب",
+            "en": "Training plans"
+          },
+          "d": {
+            "ar": "خطة فردية لمسارك وخطة مؤسسية على مستوى الشركة.",
+            "en": "An individual plan for your path and a company-wide plan."
+          },
+          "n": {
+            "ar": "نوعان",
+            "en": "2 types"
+          },
+          "blocks": [
+            {
+              "h": {
+                "ar": "خطة التدريب الفردية",
+                "en": "Individual training plan"
+              },
+              "p": {
+                "ar": "رئيس القطاع بيضع خطة تدريب لكل موظف بما يتناسب مع مساره التدريبي والعملي واحتياجات وظيفته، فالخطة بتختلف من موظف لآخر حسب طبيعة شغله ومرحلته.",
+                "en": "Your sector head sets a training plan that fits your learning and career path and the needs of your role, so the plan differs from one employee to another."
+              }
+            },
+            {
+              "h": {
+                "ar": "خطة التدريب المؤسسي",
+                "en": "Institutional training plan"
+              },
+              "p": {
+                "ar": "خطة عامة وشاملة على مستوى الشركة بتعكس توجه بي تك، والتدريب فيها عام لجميع الوظائف من كل القطاعات، زي برامج التحول الرقمي والذكاء الاصطناعي.",
+                "en": "A company-wide plan reflecting B.Tech's direction. Its training is open to all roles across all sectors, covering areas such as digital transformation and artificial intelligence."
+              },
+              "chips": [
+                {
+                  "ar": "التحول الرقمي",
+                  "en": "Digital transformation"
+                },
+                {
+                  "ar": "الذكاء الاصطناعي",
+                  "en": "Artificial intelligence"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "acad-hub",
+          "c": "#9E1478",
+          "ic": "book",
+          "t": {
+            "ar": "The Mind Hub",
+            "en": "The Mind Hub"
+          },
+          "d": {
+            "ar": "مكتبة الشركة ونظام القراءة والاستعارة.",
+            "en": "The company library and its reading and borrowing system."
+          },
+          "n": {
+            "ar": "أكثر من 900 كتاب",
+            "en": "900+ books"
+          },
+          "blocks": [
+            {
+              "p": {
+                "ar": "مكتبة بي تك رجعت بشكل واسم جديد يناسب المبنى الجديد: The Mind Hub، في الدور الأول بجوار قاعة عبدالله سلام. هتلاقي مجموعة مختارة من الكتب بالعربي والإنجليزي تشمل تطوير الذات والروايات وموضوعات متنوعة.",
+                "en": "The B.Tech library is back with a new look and name to match the new building: The Mind Hub, on the first floor next to the Abdullah Salam hall. You'll find a curated Arabic and English collection covering self-development, fiction and more."
+              },
+              "facts": [
+                {
+                  "ar": "أكثر من 900 كتاب في مجالات وموضوعات متنوعة",
+                  "en": "Over 900 books across many fields"
+                },
+                {
+                  "ar": "تصنيف واضح للكتب يساعدك توصل للي بتدور عليه بسرعة",
+                  "en": "Clear classification so you find what you need quickly"
+                },
+                {
+                  "ar": "نظام جديد بيسهّل عليك اختيار كتابك واستعارته",
+                  "en": "A new system that makes choosing and borrowing easier"
+                }
+              ],
+              "img": "mindhub_shot"
+            },
+            {
+              "h": {
+                "ar": "خطوات بدء التجربة",
+                "en": "How to start"
+              },
+              "steps": [
+                {
+                  "ar": "استخدم الرابط أو امسح الـ QR Code للوصول إلى نموذج الاستعارة",
+                  "en": "Use the link or scan the QR code to reach the borrowing form"
+                },
+                {
+                  "ar": "اكتب اسمك والكود الوظيفي عشان السيستم يتعرف عليك ويسجل تجربتك",
+                  "en": "Enter your name and employee ID so the system can identify you and record your activity"
+                },
+                {
+                  "ar": "اختار إذا كنت حابب تقرأ الكتاب في المكان أو تستعيره",
+                  "en": "Choose whether to read on site or borrow"
+                },
+                {
+                  "ar": "ابحث عن الكتاب باستخدام خيارات التصفية، واستخدم أيقونة الموقع لمعرفة مكانه على الرف",
+                  "en": "Search using the filters and use the location icon to find it on the shelf"
+                },
+                {
+                  "ar": "بعد ما تخلص قراءة، سيب الكتاب على الطاولة وفريق الأكاديمي هيرجّعه لرفه",
+                  "en": "When you're done, leave the book on the table and the Academy team will reshelve it"
+                }
+              ],
+              "links": [
+                {
+                  "t": {
+                    "ar": "نموذج الاستعارة",
+                    "en": "Borrowing form"
+                  },
+                  "u": "https://library-manager-6a049f65.base44.app/login?from_url=https%3A%2F%2Flibrary-manager-6a049f65.base44.app%2F"
+                }
+              ],
+              "qr": {
+                "ar": "امسح الكود من موبايلك للوصول المباشر لنموذج الاستعارة، أو اضغط على الزر فوق.",
+                "en": "Scan the code with your phone to open the borrowing form directly, or use the button above."
+              }
+            },
+            {
+              "h": {
+                "ar": "تعليمات الاستعارة",
+                "en": "Borrowing rules"
+              },
+              "facts": [
+                {
+                  "ar": "الاستعارة متاحة للموظف بشكل شخصي، ويمكن لأبناء العاملين الاستفادة منها وفقا للضوابط المعمول بها",
+                  "en": "Borrowing is personal and non-transferable, except for employees' children under the applicable rules"
+                },
+                {
+                  "ar": "مدة استعارة الكتاب 14 يوما، مع إمكانية التجديد مرة واحدة لمدة 14 يوما إضافية",
+                  "en": "Books are lent for 14 days, renewable once for another 14 days"
+                },
+                {
+                  "ar": "يمكنك استعارة كتابين كحد أقصى في المرة الواحدة",
+                  "en": "Up to two books at a time"
+                },
+                {
+                  "ar": "تتوفر بعض الكتب والمواد السمعية والبصرية للاستعارة وفقا للسياسة المتبعة",
+                  "en": "Some audio and visual materials are also available under the policy"
+                },
+                {
+                  "ar": "الموظف مسؤول عن الحفاظ على المواد المستعارة وإعادتها في الموعد وبنفس الحالة",
+                  "en": "You are responsible for keeping borrowed items in good condition and returning them on time"
+                },
+                {
+                  "ar": "في حالة فقدان أو إتلاف أي مادة، يتحمل الموظف تكلفة استبدالها وقد تُخصم من الراتب",
+                  "en": "If an item is lost or damaged, you cover its replacement cost, which may be deducted from salary"
+                },
+                {
+                  "ar": "تكرار التأخر في الإرجاع قد يؤدي إلى الحرمان من خدمة الاستعارة",
+                  "en": "Repeated late returns may suspend your borrowing privileges"
+                }
+              ]
+            },
+            {
+              "h": {
+                "ar": "تمديد الاستعارة",
+                "en": "Renewing a loan"
+              },
+              "facts": [
+                {
+                  "ar": "التمديد مرة واحدة فقط لمدة 14 يوما إضافية",
+                  "en": "One renewal only, for an extra 14 days"
+                },
+                {
+                  "ar": "يُطلب التمديد قبل انتهاء فترة الاستعارة بـ 3 أيام عمل على الأقل",
+                  "en": "Request it at least 3 working days before the loan ends"
+                },
+                {
+                  "ar": "يتطلب موافقة المسؤول من فريق بي تك أكاديمي",
+                  "en": "It needs approval from the B.Tech Academy team"
+                },
+                {
+                  "ar": "لا يمكن التمديد في حالة وجود طلبات أخرى على نفس الكتاب",
+                  "en": "No renewal if someone else has requested the same book"
+                },
+                {
+                  "ar": "لا يُعتبر التمديد ساريا إلا بعد الحصول على الموافقة",
+                  "en": "A renewal is only valid once approved"
+                }
+              ]
+            },
+            {
+              "h": {
+                "ar": "استرجاع الكتاب",
+                "en": "Returning a book"
+              },
+              "facts": [
+                {
+                  "ar": "يتم مراجعة وتأكيد عملية الاسترجاع من المسؤول بفريق بي تك أكاديمي",
+                  "en": "Returns are reviewed and confirmed by the Academy team"
+                },
+                {
+                  "ar": "تأكد من صحة الكود الوظيفي المسجل قبل إتمام الاسترجاع",
+                  "en": "Check your registered employee ID before completing the return"
+                },
+                {
+                  "ar": "يجب إعادة الكتاب بنفس الحالة الجيدة التي تم استلامه بها",
+                  "en": "Return the book in the same good condition"
+                },
+                {
+                  "ar": "في حال وجود أي تلف، أبلغ عنه فورا عند إعادة الكتاب",
+                  "en": "Report any damage immediately on return"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "summer",
+      "c": "#D1197E",
+      "c2": "#8E1688",
+      "cat": "lifestyle",
+      "ic": "sun",
+      "t": {
+        "ar": "برنامج المصيف",
+        "en": "Summer Programme"
+      },
+      "intro": {
+        "ar": "إقامة مدعومة من الشركة لك ولأسرتك على مدار الصيف.",
+        "en": "Company-subsidised stays for you and your family all summer."
+      },
+      "blocks": [
+        {
+          "ended": 1,
+          "h": {
+            "ar": "برنامج مصيف 2026 انتهى",
+            "en": "The 2026 summer programme has ended"
+          },
+          "p": {
+            "ar": "خلص برنامج مصيف 2026 بأفواجه ووجهاته. انتظرونا في برنامج 2027، وهيتعلن في موعده عبر قنوات التواصل الداخلي. تحت تلاقي تفاصيل وأسعار 2026 للاطلاع.",
+            "en": "The 2026 summer programme has finished. Watch out for the 2027 programme, which will be announced on the internal channels. Below are the 2026 details and prices for reference."
+          }
+        },
+        {
+          "h": {
+            "ar": "آلية البرنامج",
+            "en": "How the programme works"
+          },
+          "p": {
+            "ar": "بيعلن عن برنامج المصيف سنويا في شهر يونيو، وبيتيح للموظفين وأسرهم الاستمتاع بعروض إقامة في وحدات ساحلية وفندقية بأسعار مميزة ومدعمة من الشركة.",
+            "en": "The summer programme is announced every June, offering employees and their families stays in coastal and hotel units at special, company-subsidised rates."
+          },
+          "facts": [
+            {
+              "ar": "الشركة بتقدم دعم مباشر في سعر الوحدة",
+              "en": "The company subsidises part of the unit price"
+            },
+            {
+              "ar": "المبلغ المتبقي بيتقسط على 7 أشهر تخصم من الراتب مباشرة",
+              "en": "The balance is paid over 7 monthly salary deductions"
+            },
+            {
+              "ar": "بعد الإعلان بتختار الوحدة وتاريخ الحجز، ولو الطلب زاد عن الطاقة المتاحة بتجرى قرعة عادلة",
+              "en": "After the announcement you pick a unit and dates. If demand exceeds capacity, a fair draw decides"
+            }
+          ],
+          "img": "summer"
+        },
+        {
+          "dest": 1,
+          "h": {
+            "ar": "وجهات وأسعار 2026",
+            "en": "2026 destinations & prices"
+          },
+          "p": {
+            "ar": "اختر الوجهة عشان تشوف تفاصيلها وأسعارها.",
+            "en": "Pick a destination to see its details and prices."
+          }
+        }
+      ]
+    },
+    {
+      "id": "phone",
+      "c": "#631BA6",
+      "c2": "#A21CAF",
+      "cat": "rewards",
+      "ic": "wifi",
+      "t": {
+        "ar": "الهاتف والإنترنت",
+        "en": "Mobile & Internet"
+      },
+      "intro": {
+        "ar": "خطوط مخفضة من فودافون ليك ولأسرتك.",
+        "en": "Discounted Vodafone lines for you and your family."
+      },
+      "blocks": [
+        {
+          "p": {
+            "ar": "حرصا على توفير وسائل تواصل ميسّرة للموظفين وأسرهم، بي تك بتتيح لكل موظف الحصول على حتى 5 شرائح هاتف مخفضة من شركة فودافون.",
+            "en": "To keep you connected, B.Tech gives every employee up to five discounted Vodafone lines for personal and family use."
+          },
+          "facts": [
+            {
+              "ar": "تخفيض 27% على جميع باقات فودافون المتاحة",
+              "en": "27% off all available Vodafone plans"
+            },
+            {
+              "ar": "الشرائح مخصصة للاستخدام الشخصي والعائلي",
+              "en": "Lines are for personal and family use"
+            },
+            {
+              "ar": "الأسعار تفضيلية من خلال العقد المؤسسي ولا تتوفر للأفراد",
+              "en": "Rates come from the corporate contract and aren't available to individuals"
+            },
+            {
+              "ar": "للاستفسار عن تفاصيل الاشتراك والباقات تواصل مع فريق الموارد البشرية",
+              "en": "For plans and enrolment, contact the HR team"
+            }
+          ]
+        }
+      ],
+      "soon": false
+    },
+    {
+      "id": "umrah",
+      "c": "#5C487A",
+      "c2": "#3B2B57",
+      "cat": "lifestyle",
+      "ic": "umrah",
+      "soon": true,
+      "t": {
+        "ar": "برنامج العمرة",
+        "en": "Umrah Programme"
+      },
+      "intro": {
+        "ar": "",
+        "en": ""
+      },
+      "blocks": []
+    },
+    {
+      "id": "life",
+      "c": "#36168C",
+      "c2": "#5B21B6",
+      "cat": "care",
+      "ic": "shield",
+      "t": {
+        "ar": "التأمين على الحياة",
+        "en": "Life Insurance"
+      },
+      "intro": {
+        "ar": "تغطية لكل العاملين، الشركة بتتحمل تكلفتها بالكامل.",
+        "en": "Cover for every employee, paid in full by the company."
+      },
+      "blocks": [
+        {
+          "p": {
+            "ar": "التأمين على الحياة بيشمل كل العاملين في الشركة مع التأمين الطبي وبنفس التوقيت، والشركة بتتحمل تكلفته بالكامل. التغطية بتشمل الأضرار الكلية أو الوفاة اللي ممكن تحصل للموظف طبقا لشروط عقد التأمين على الحياة واستيفاء الحالة للشروط.",
+            "en": "Life cover applies to all employees alongside the medical policy and on the same cycle, fully paid by the company. It covers total disability or death, subject to the policy terms and eligibility."
+          },
+          "facts": [
+            {
+              "ar": "في حالة وفاة العامل خلال العمل: تعويض 44 شهر",
+              "en": "Death during work: 44 months' compensation"
+            },
+            {
+              "ar": "في حالة الوفاة خارج أوقات العمل: تعويض 22 شهر",
+              "en": "Death outside working hours: 22 months' compensation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "takaful",
+      "c": "#9E1478",
+      "c2": "#DE1682",
+      "cat": "care",
+      "ic": "hands",
+      "t": {
+        "ar": "يوم التكافل",
+        "en": "Takaful Day"
+      },
+      "intro": {
+        "ar": "مستحقات الوفاة ويوم التكافل لأسر زملائنا.",
+        "en": "Death benefits and Takaful Day for our colleagues' families."
+      },
+      "blocks": [
+        {
+          "p": {
+            "ar": "تقديرا من الشركة لزملائنا اللي توفوا خلال فترة عملهم بالشركة، بتصرف الشركة مستحقات الوفاة ويوم التكافل إلى الورثة طبقا للتوزيع القانوني للتركة.",
+            "en": "In recognition of colleagues who pass away during their service, the company pays death benefits and Takaful Day proceeds to the heirs, following the legal distribution of the estate."
+          },
+          "facts": [
+            {
+              "ar": "مستحقات الوفاة: راتب 3 شهور من صافي الراتب يصرف من الشركة إلى الورثة",
+              "en": "Death benefit: three months of net salary paid by the company to the heirs"
+            },
+            {
+              "ar": "يوم التكافل: منحة من الشركة بقيمة يوم واحد من الراتب الأساسي لجميع العاملين، وتتحملها الشركة بالكامل بدون أي خصومات على الموظفين",
+              "en": "Takaful Day: a company grant equal to one day of basic salary for every employee, borne fully by the company with no deduction from staff"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "remote",
+      "c": "#35197A",
+      "c2": "#6B21A8",
+      "cat": "growth",
+      "ic": "remote",
+      "wide": 1,
+      "t": {
+        "ar": "العمل عن بعد",
+        "en": "Remote Work"
+      },
+      "intro": {
+        "ar": "مرونة في الوظائف اللي بتسمح بيها طبيعة العمل.",
+        "en": "Flexibility where the role allows it."
+      },
+      "blocks": [
+        {
+          "p": {
+            "ar": "الشركة بتتيح العمل عن بعد للوظائف اللي ما بيأثرش فيها العمل عن بعد على متطلبات العمل، ويتم بالاتفاق وموافقة المدير المباشر وبما لا يتعارض مع حاجة العمل.",
+            "en": "Remote work is available for roles where it doesn't affect job requirements. It is agreed with and approved by your direct manager, provided it doesn't conflict with business needs."
+          }
+        }
+      ]
+    }
+  ]
+}
