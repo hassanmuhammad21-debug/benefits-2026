@@ -1651,13 +1651,7 @@
             "ar": "الكارت الإلكتروني، طلبات الاسترداد، وحل مشاكل الدخول.",
             "en": "E-card, reimbursement requests and login help."
           },
-          "n": {
-            "ar": "E-Services",
-            "en": "E-Services"
-          },
-          "blocks": [
-            {
-              "p": {
+                        "p": {
                 "ar": "كل معاملاتك الطبية بتتم من خلال تطبيق MetLife OneShield App: عرض الكارت الطبي الإلكتروني، الاطلاع على جدول المزايا، وتقديم طلبات الاسترداد الطبي.",
                 "en": "All your medical transactions run through the MetLife OneShield app: view your e-card, check your table of benefits and submit reimbursement claims."
               },
