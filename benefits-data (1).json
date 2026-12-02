@@ -696,7 +696,7 @@ let CFG = {
     "B": "123456",
     "C": "1234567"
   },
-  "adminPass": "Admin&12345",
+  "adminPass": "Admin&1234",
   "title": {
     "ar": "كتيب المزايا للعاملين 2026",
     "en": "Employee Benefits Book 2026"
